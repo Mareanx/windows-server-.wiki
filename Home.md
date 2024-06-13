@@ -102,11 +102,9 @@ Nesse caso como eu queria com interface gráfica eu optei pela segunda opção
 
 Após a conclusão dos passos anteriores você terá a seguinte tela: 
 
-![Captura de tela de 2024-06-13 17-40-49](https://github.com/Mareanx/windows-server-/assets/104228036/928522d2-cc6f-4758-8330-019efc4c38df)
+![Captura de tela de 2024-06-13 17-40-49](https://github.com/Mareanx/windows-server-/assets/104228036/39474a28-d793-4a12-af4d-efb90378a1e9)
 
 Escolha uma senha segura e finalize
-
-![Captura de tela de 2024-06-13 17-42-13](https://github.com/Mareanx/windows-server-/assets/104228036/d201eda1-6acf-4953-a7d2-2061818bbde0)
 
 Prontinho, o passo de virtualização está completo 
 
