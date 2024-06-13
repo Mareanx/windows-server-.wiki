@@ -108,8 +108,7 @@ Escolha uma senha segura e finalize
 
 Prontinho, o passo de virtualização está completo 
 
+![Captura de tela de 2024-06-13 17-47-06](https://github.com/Mareanx/windows-server-/assets/104228036/9bb4fc62-e020-42ca-9b34-dace97cd1c95)
 
-
-
-
+Agora vamos começar!!!
 
