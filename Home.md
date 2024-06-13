@@ -1,3 +1,7 @@
+<p align="center">
+<img src="https://i.pinimg.com/736x/17/80/e2/1780e2a5db25aff5fd9ed38b1be533c6.jpg" alt="Alt Text">
+</p>
+
 ## Introdução 
 
 Bem-vindo à Wiki desenvolvida como parte do trabalho da disciplina de Redes II, oferecida no curso de Ciência da Computação do IFMA e ministrada pelo Professor Paulo Henrique. Esta plataforma foi cuidadosamente concebida com o propósito central de registrar minuciosamente todas as etapas da implementação do Windows Server. Seja você um iniciante curioso ou um entusiasta experiente, aqui encontrará um recurso abrangente e de fácil acesso para entender e dominar os meandros desse sistema operacional essencial em ambientes de rede.
