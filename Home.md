@@ -72,7 +72,32 @@ Agora basta clicar em "acrescentar" e selecionar a ISO a partir do local ela foi
 
 ![Captura de tela de 2024-06-13 16-59-50](https://github.com/Mareanx/windows-server-/assets/104228036/97369355-68ad-4ab4-a8da-c7be15bb550d)
 
-**Importante!!: caso a ISO não seja reconhecida inicialmente será necessário renomear o nome do arquivo deixando o .ISO minúsculo, assim como está representado na imagem**
+## **Importante!!: caso a ISO não seja reconhecida inicialmente será necessário renomear o nome do arquivo deixando o .ISO minúsculo, assim como está representado na imagem**
+
+## Iniciando a Virtualização da ISO
+
+Após finalizar os passos anteriores você terá a seguinte tela: 
+
+![Captura de tela de 2024-06-13 17-22-36](https://github.com/Mareanx/windows-server-/assets/104228036/8d958936-ec56-41b6-b776-fd043140bfc9)
+
+Configure da forma que achar melhor e prossiga
+
+![Captura de tela de 2024-06-13 17-22-44](https://github.com/Mareanx/windows-server-/assets/104228036/8725be25-c8ba-433c-bca9-97c15c63c2e2)
+
+Clique em "install now" para começar a instalação
+
+![Captura de tela de 2024-06-13 17-22-54](https://github.com/Mareanx/windows-server-/assets/104228036/005fcd1e-7bfb-4e5f-9fac-d83728157d75)
+
+A partir desse ponto, você terá as seguintes opções: 
+![Captura de tela de 2024-06-13 17-23-04](https://github.com/Mareanx/windows-server-/assets/104228036/f992adeb-e305-45b8-bf6b-447af568864c)
+
+Nesse caso como eu queria com interface gráfica eu optei pela segunda opção
+
+## **Importante!!!: a opção escolhida definirá se vai ter interface gráfica ou não** 
+
+Nesse caso como eu queria com interface gráfica eu optei pela segunda opção
+
+
 
 
 
