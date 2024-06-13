@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://i.pinimg.com/736x/17/80/e2/1780e2a5db25aff5fd9ed38b1be533c6.jpg" alt="Alt Text">
+<img src="" alt="Alt Text">
 </p>
 
 ## Introdução 
