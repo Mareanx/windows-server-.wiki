@@ -106,10 +106,9 @@ Após a conclusão dos passos anteriores você terá a seguinte tela:
 
 Escolha uma senha segura e finalize
 
+![Captura de tela de 2024-06-13 17-42-13](https://github.com/Mareanx/windows-server-/assets/104228036/d201eda1-6acf-4953-a7d2-2061818bbde0)
 
-
-
-
+Prontinho, o passo de virtualização está completo 
 
 
 
