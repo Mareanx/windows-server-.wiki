@@ -28,8 +28,51 @@ Ao navegar por esta Wiki, você mergulhará em informações detalhadas e recurs
 * Armazenamento: SSD de 512GB PCIe NVMe M.2
 
 
+# Configurando a Máquina Virtual
+
+ O primeiro passo para estabelecer o servidor é preparar a nossa máquina virtual para virtualização. Para isso, é necessário acessar a opção "Novo" para iniciar o processo de configuração da máquina virtual.
+
+![Captura de tela de 2024-06-13 16-50-29](https://github.com/Mareanx/windows-server-/assets/104228036/2f8b9a8f-96cd-40fd-9b27-7d1512327118)
+
+Ao clicar em novo irá aparecer as configurações necessárias para virtualização
+
+![Captura de tela de 2024-06-13 16-57-29](https://github.com/Mareanx/windows-server-/assets/104228036/eaa09e49-e5d2-4696-b841-c2face49b036)
+
+primeiro é preciso colocar um nome na máquina
+
+![Captura de tela de 2024-06-13 16-57-57](https://github.com/Mareanx/windows-server-/assets/104228036/f5802e2d-014e-45bd-809c-04d31e31e979)
+
+e em seguida é apenas prosseguir 
 
 
+![Captura de tela de 2024-06-13 16-58-04](https://github.com/Mareanx/windows-server-/assets/104228036/f65b3802-7a78-448a-9b39-0a5aec549e60)
+
+![Captura de tela de 2024-06-13 16-58-13](https://github.com/Mareanx/windows-server-/assets/104228036/3e283793-69be-4a7d-9f58-dc169ec9c7eb)
+
+![Captura de tela de 2024-06-13 16-58-42](https://github.com/Mareanx/windows-server-/assets/104228036/4623dff2-ca9d-446d-9b20-aa0865fe869b)
+
+![Captura de tela de 2024-06-13 16-58-48](https://github.com/Mareanx/windows-server-/assets/104228036/4494290c-c75b-4595-8467-2e667fa5a610)
+
+![Captura de tela de 2024-06-13 16-58-58](https://github.com/Mareanx/windows-server-/assets/104228036/dbd1039f-2497-4d9e-a9da-2c6c68c65c70)
+
+Após a execução desses passos a máquina virtual estará criada, porém ainda é preciso seguir mais alguns passos
+
+
+![Captura de tela de 2024-06-13 16-59-09](https://github.com/Mareanx/windows-server-/assets/104228036/e2b914d4-707e-42db-b766-1105a28a8bd9)
+
+Para adicionar a ISO é preciso ir até a opção "iniciar" e clicar no ícone ao lado da barra de seleção
+
+![Captura de tela de 2024-06-13 17-12-13](https://github.com/Mareanx/windows-server-/assets/104228036/c21405a4-1b1c-4be0-85b7-b27074b9ad18)
+
+Depois disso ira aparecer a seguinte janela: 
+
+![Captura de tela de 2024-06-13 16-59-40](https://github.com/Mareanx/windows-server-/assets/104228036/44553c1b-22ed-47f0-93c2-24f16401d7d9)
+
+Agora basta clicar em "acrescentar" e selecionar a ISO a partir do local ela foi instalada: 
+
+![Captura de tela de 2024-06-13 16-59-50](https://github.com/Mareanx/windows-server-/assets/104228036/97369355-68ad-4ab4-a8da-c7be15bb550d)
+
+**Importante!!: caso a ISO não seja reconhecida inicialmente será necessário renomear o nome do arquivo deixando o .ISO minúsculo, assim como está representado na imagem**
 
 
 
