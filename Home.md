@@ -28,7 +28,7 @@ Ao navegar por esta Wiki, você mergulhará em informações detalhadas e recurs
 * Armazenamento: SSD de 512GB PCIe NVMe M.2
 
 
-# Configurando a Máquina Virtual
+## Configurando a Máquina Virtual
 
  O primeiro passo para estabelecer o servidor é preparar a nossa máquina virtual para virtualização. Para isso, é necessário acessar a opção "Novo" para iniciar o processo de configuração da máquina virtual.
 
