@@ -164,5 +164,8 @@ Antes de prosseguir com as configurações, é necessário fazer uma atualizaç�
 
 ![Captura de tela de 2024-06-14 05-45-55](https://github.com/Mareanx/windows-server-/assets/104228036/edc7c19b-e6ae-42e6-bb6c-016a3c579c7e)
 
+![Captura de tela de 2024-06-14 05-50-57](https://github.com/Mareanx/windows-server-/assets/104228036/9d0ecdad-b366-4176-b35f-7b483e9ce590)
+
+
 
 
