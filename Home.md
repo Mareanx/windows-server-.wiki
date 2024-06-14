@@ -72,7 +72,7 @@ Agora basta clicar em "acrescentar" e selecionar a ISO a partir do local ela foi
 
 ![Captura de tela de 2024-06-13 16-59-50](https://github.com/Mareanx/windows-server-/assets/104228036/97369355-68ad-4ab4-a8da-c7be15bb550d)
 
-### **Importante!!: caso a ISO não seja reconhecida inicialmente será necessário renomear o nome do arquivo deixando o .ISO minúsculo, assim como está representado na imagem**
+ > ### ⚠️ **Importante!!: caso a ISO não seja reconhecida inicialmente será necessário renomear o nome do arquivo deixando o .ISO minúsculo, assim como está representado na imagem**
 
 ## Iniciando a Virtualização da ISO
 
@@ -93,22 +93,76 @@ A partir desse ponto, você terá as seguintes opções:
 
 Nesse caso como eu queria com interface gráfica eu optei pela segunda opção
 
-### **Importante!!!: a opção escolhida definirá se vai ter interface gráfica ou não** 
+> ### ⚠️ **Importante!!!: a opção escolhida definirá se vai ter interface gráfica ou não** 
 
 ***
 
 
 ## Personalizando configurações
 
+
 Após a conclusão dos passos anteriores você terá a seguinte tela: 
 
-![Captura de tela de 2024-06-13 17-40-49](https://github.com/Mareanx/windows-server-/assets/104228036/39474a28-d793-4a12-af4d-efb90378a1e9)
+![Captura de tela de 2024-06-13 17-40-49](https://github.com/Mareanx/windows-server-/assets/104228036/9aa32a4f-c145-4fb2-b2b6-c21c764adae6)
 
 Escolha uma senha segura e finalize
 
 Prontinho, o passo de virtualização está completo 
 
-![Captura de tela de 2024-06-13 17-47-06](https://github.com/Mareanx/windows-server-/assets/104228036/9bb4fc62-e020-42ca-9b34-dace97cd1c95)
+![Captura de tela de 2024-06-13 17-47-06](https://github.com/Mareanx/windows-server-/assets/104228036/8f88c218-6921-4e68-8030-d218343f50e1)
 
-Agora vamos começar!!!
+
+***
+
+
+## Visão Geral
+
+Após seguir todas as instruções anteriores, você será apresentado à seguinte tela inicial.
+
+![Captura de tela de 2024-06-14 04-52-37](https://github.com/Mareanx/windows-server-/assets/104228036/e87314a8-a304-441f-b4d4-ec9c848db2ad)
+
+Caso o Server Manager não tenha sido inicializado inicialmente, basta acessar o ícone do Windows localizado no canto direito da tela e iniciar o Server Manager.
+
+
+![Captura de tela de 2024-06-14 05-08-49](https://github.com/Mareanx/windows-server-/assets/104228036/484e211b-f6f7-403d-81c1-810f694ecd8d)
+
+
+Quando o serviço for inicializado você verá um Dashboard. 
+
+![Captura de tela de 2024-06-14 05-13-26](https://github.com/Mareanx/windows-server-/assets/104228036/9a14d084-53fc-4efa-b90f-73d5a1c9ce5d)
+
+Na barra localizada no canto direito da tela teremos os serviços que usaremos durante todo o percurso: **Dashboard**, **Local Server**, **All Servers** e o **File and Storage Services**
+
+* O **Dashboard** do Windows Server é uma ferramenta central que fornece uma visão geral do status e desempenho do servidor. Ele oferece acesso rápido a informações importantes, como notificações de eventos, status de serviços, uso de recursos do sistema, tarefas administrativas comuns e links para ferramentas de administração. O Dashboard facilita o monitoramento e a administração do servidor, permitindo que os administradores visualizem e gerenciem rapidamente as operações essenciais do sistema.
+
+* O **"Local Server"** no Windows Server é uma ferramenta que permite aos administradores configurar e gerenciar as configurações básicas do servidor diretamente na máquina local. Ele oferece acesso rápido a configurações importantes, como configurações de firewall, configurações de atualização automática, configurações de identificação do servidor, configurações de data e hora, configurações de rede e acesso remoto, entre outros. O Local Server simplifica o processo de administração do servidor, centralizando as configurações fundamentais em uma única interface de fácil acesso.
+
+![Captura de tela de 2024-06-14 05-22-53](https://github.com/Mareanx/windows-server-/assets/104228036/e5175e97-fb9f-481e-84fb-9b883a416aa0)
+
+* O **"All Servers"** é uma funcionalidade do Windows Server Manager que permite aos administradores visualizar e gerenciar vários servidores de forma centralizada a partir de uma única interface. Ele é especialmente útil em ambientes onde há vários servidores implantados e é necessário monitorar e administrar todos eles de maneira eficiente. Com o "All Servers", os administradores podem verificar o status de vários servidores, revisar alertas e notificações, executar tarefas de administração em massa e automatizar processos de gerenciamento em toda a infraestrutura de servidor. Isso simplifica significativamente a administração de sistemas distribuídos, economizando tempo e esforço.
+
+![Captura de tela de 2024-06-14 05-26-51](https://github.com/Mareanx/windows-server-/assets/104228036/c90e0f65-63ae-49ff-b111-c0d3eafd4f71)
+
+* Os **"File and Storage Services"** (Serviços de Arquivos e Armazenamento) são um conjunto de recursos e funcionalidades oferecidos pelo Windows Server para gerenciamento de dados e armazenamento em rede. Esses serviços permitem que os administradores configurem e gerenciem compartilhamentos de arquivos, armazenamento em bloco, serviços de armazenamento de arquivos, replicação de arquivos, serviços de iSCSI e etc.
+
+![Captura de tela de 2024-06-14 05-29-42](https://github.com/Mareanx/windows-server-/assets/104228036/0ff290c3-0b1d-4d42-a4d1-6ec16c1bc85c)
+
+***
+
+## Atualizando
+
+Antes de prosseguir com as configurações, é necessário fazer uma atualização, essa etapa tem grande importância, o windows desatualizado fica propenso a ataque de invasores, para isso vamos até windows update (basta ir na barra de pesquisa do windows e procurar pelo nome).
+
+
+![Captura de tela de 2024-06-14 05-37-22](https://github.com/Mareanx/windows-server-/assets/104228036/6632f745-9b63-4bdd-b97f-4967f3183ccd)
+
+> ### ⚠️ **Importante!!!: em casos de teste em máquina virtual só atualize se tiver espaço alocado em disco suficiente.
+
+
+![Captura de tela de 2024-06-14 05-44-38](https://github.com/Mareanx/windows-server-/assets/104228036/80e0ff2f-bdc3-4be6-bae8-151b0f9af35e)
+
+
+![Captura de tela de 2024-06-14 05-45-55](https://github.com/Mareanx/windows-server-/assets/104228036/edc7c19b-e6ae-42e6-bb6c-016a3c579c7e)
+
+
 
