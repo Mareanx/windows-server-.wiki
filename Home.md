@@ -204,6 +204,35 @@ Depois da reinicialização ser concluída as alterações terão sido aplicadas
 ![Captura de tela de 2024-06-14 09-21-45](https://github.com/Mareanx/windows-server-/assets/104228036/bdaafd5c-5515-43d4-a389-1e8e7a90050d)
 
 
+***
+### Configurando a hora
+
+Agora que finalizamos o processo de configuração do nome do computador, é crucial configurar corretamente o relógio. Embora possa parecer um passo trivial, a precisão do relógio é de extrema importância, especialmente em servidores. Isso se deve ao fato de que todos os registros do sistema, como logs de eventos e auditorias, dependem da hora correta. Se as horas estiverem desajustadas, podem ocorrer problemas de sincronização de eventos. Além disso, a correção desses problemas é dificultada quando os registros de log contêm informações incorretas sobre o momento em que ocorreram os eventos. Portanto, garantir a acurácia do relógio é essencial para a integridade e a eficiência do sistema como um todo. Para isso iremos em **Time Zone**
+
+
+![Captura de tela de 2024-06-14 18-09-32](https://github.com/Mareanx/windows-server-/assets/104228036/f85fa7c3-693c-4055-91e3-e1e12836a37f)
+
+
+Vá até change date and time e coloque a o local no qual você irá operar, no meu caso como a configuração de data e hora já estavam no horário de Brasília não foi preciso fazer alterações. 
+
+![Captura de tela de 2024-06-14 18-10-46](https://github.com/Mareanx/windows-server-/assets/104228036/51cacb5d-4fd7-4791-b58f-b272dd69a6c7)
+
+![Captura de tela de 2024-06-14 18-15-54](https://github.com/Mareanx/windows-server-/assets/104228036/917c9023-03a5-4845-9559-ff3229944baa)
+
+![Captura de tela de 2024-06-14 18-09-32](https://github.com/Mareanx/windows-server-/assets/104228036/8905cc93-59ec-48bd-853a-9fded67a4552)
+
+
+Agora vá até **Internet Time** e clique em **Change Settings**
+
+
+![Captura de tela de 2024-06-14 18-17-59](https://github.com/Mareanx/windows-server-/assets/104228036/35d1eb80-c216-45ab-a6f9-7f41bba9f421)
+
+Vamos alterar o servidor do **time.windows.com** pelo  **time.nist.gov** e
+
+
+![Captura de tela de 2024-06-14 18-56-45](https://github.com/Mareanx/windows-server-/assets/104228036/5d42041a-01f6-4a91-b6c2-2e55fd2669c5)
+
+
 
 
 
