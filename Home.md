@@ -2,7 +2,7 @@
 <img src="" alt="Alt Text">
 </p>
 
-## Introdução 
+## 1.Introdução 
 
 Bem-vindo à Wiki desenvolvida como parte do trabalho da disciplina de Redes II, oferecida no curso de Ciência da Computação do IFMA e ministrada pelo Professor Paulo Henrique. Esta plataforma foi cuidadosamente concebida com o propósito central de registrar minuciosamente todas as etapas da implementação do Windows Server. Seja você um iniciante curioso ou um entusiasta experiente, aqui encontrará um recurso abrangente e de fácil acesso para entender e dominar os meandros desse sistema operacional essencial em ambientes de rede.
 
@@ -11,7 +11,7 @@ Ao navegar por esta Wiki, você mergulhará em informações detalhadas e recurs
 
 ***
 
-## Recursos utilizados:
+## 2.Recursos utilizados:
 * **Máquina Virtual (VM):** Utilizar uma plataforma de virtualização, como VMware Workstation, VirtualBox ou Hyper-V, para criar uma máquina virtual onde o Windows Server 2016 será instalado e configurado. A VM permite simular um ambiente de servidor sem a necessidade de hardware físico dedicado.
 > **link para download da Máquina Virtual**: https://www.virtualbox.org/wiki/Downloads
 
@@ -21,14 +21,14 @@ Ao navegar por esta Wiki, você mergulhará em informações detalhadas e recurs
 
 
 ***
-## Especificação do Computador: 
+## 3.Especificação do Computador: 
 * 13ª geração Intel® Core™ i5-13450HX (10-core, cache de 20MB, até 4.6GHz)
 * Memória RAM: 16GB DDR5 (2x8GB) 4800MT/s
 * Placa de Vídeo: NVIDIA® GeForce® RTX™ 3050, 6GB GDDR6
 * Armazenamento: SSD de 512GB PCIe NVMe M.2
 
 
-## Configurando a Máquina Virtual
+## 4.Configurando a Máquina Virtual
 
  O primeiro passo para estabelecer o servidor é preparar a nossa máquina virtual para virtualização. Para isso, é necessário acessar a opção "Novo" para iniciar o processo de configuração da máquina virtual.
 
@@ -74,7 +74,7 @@ Agora basta clicar em "acrescentar" e selecionar a ISO a partir do local ela foi
 
  > ### ⚠️ **Importante!!: caso a ISO não seja reconhecida inicialmente será necessário renomear o nome do arquivo deixando o .ISO minúsculo, assim como está representado na imagem**
 
-## Iniciando a Virtualização da ISO
+## 5.Inicializando a Virtualização da ISO
 
 Após finalizar os passos anteriores você terá a seguinte tela: 
 
@@ -98,7 +98,7 @@ Nesse caso como eu queria com interface gráfica eu optei pela segunda opção
 ***
 
 
-## Personalizando configurações
+## 6.Personalizando configurações
 
 
 Após a conclusão dos passos anteriores você terá a seguinte tela: 
@@ -115,7 +115,7 @@ Prontinho, o passo de virtualização está completo
 ***
 
 
-## Visão Geral
+## 7.Visão Geral
 
 Após seguir todas as instruções anteriores, você será apresentado à seguinte tela inicial.
 
@@ -149,7 +149,7 @@ Na barra localizada no canto direito da tela teremos os serviços que usaremos d
 
 ***
 
-## Atualizando
+## 8.Atualizando
 
 Antes de prosseguir com as configurações, é necessário fazer uma atualização, essa etapa tem grande importância, o windows desatualizado fica propenso a ataque de invasores, para isso vamos até windows update (basta ir na barra de pesquisa do windows e procurar pelo nome).
 
@@ -165,6 +165,22 @@ Antes de prosseguir com as configurações, é necessário fazer uma atualizaç�
 ![Captura de tela de 2024-06-14 05-45-55](https://github.com/Mareanx/windows-server-/assets/104228036/edc7c19b-e6ae-42e6-bb6c-016a3c579c7e)
 
 ![Captura de tela de 2024-06-14 05-50-57](https://github.com/Mareanx/windows-server-/assets/104228036/9d0ecdad-b366-4176-b35f-7b483e9ce590)
+
+
+***
+
+
+Com todas as atualizações feitas vamos começar as configurações iniciais, como **Nome**, **Hora** e **IP**
+
+### Configurando o nome 
+
+Para configurar o nome vá até Local Server e clique Computer name, em seguida clique em change 
+
+![Captura de tela de 2024-06-14 08-51-28](https://github.com/Mareanx/windows-server-/assets/104228036/a15842a5-5ea3-4633-9305-3a401a7b3992)
+
+
+![Captura de tela de 2024-06-14 09-03-05](https://github.com/Mareanx/windows-server-/assets/104228036/431feb52-bb29-4d9e-8fce-15f7e87d63d8)
+
 
 
 
