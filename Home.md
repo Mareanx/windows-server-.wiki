@@ -186,6 +186,23 @@ Para configurar o nome vá até Local Server e clique Computer name, em seguida 
 
 ![Captura de tela de 2024-06-14 09-03-05](https://github.com/Mareanx/windows-server-/assets/104228036/431feb52-bb29-4d9e-8fce-15f7e87d63d8)
 
+Após clicar em change aparecerá a seguinte tela 
+
+
+![Captura de tela de 2024-06-14 09-17-49](https://github.com/Mareanx/windows-server-/assets/104228036/2cdf550b-d4c0-446c-94f6-bd1190686fc2)
+
+Para nomear eu coloquei "SRVIFMAMARIANA" no qual SRV representa o nome server, "IFMA" a instituição de ensino e MARIANA, que é meu nome (criei o server em questão).
+
+Quando as alterações de nome forem aplicadas, irá aparecer que é necessário reiniciar 
+
+![Captura de tela de 2024-06-14 09-18-48](https://github.com/Mareanx/windows-server-/assets/104228036/a9f19291-609b-4c7b-a1aa-bb7ec28e5da0)
+
+![Captura de tela de 2024-06-14 09-20-49](https://github.com/Mareanx/windows-server-/assets/104228036/35fc59ec-d40b-4965-878c-acd3f6888a47)
+
+Depois da reinicialização ser concluída as alterações terão sido aplicadas e o nome do computador será o escolhido por você. 
+
+![Captura de tela de 2024-06-14 09-21-45](https://github.com/Mareanx/windows-server-/assets/104228036/bdaafd5c-5515-43d4-a389-1e8e7a90050d)
+
 
 
 
