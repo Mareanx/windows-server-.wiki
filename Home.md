@@ -161,7 +161,7 @@ Antes de prosseguir com as configurações, é necessário fazer uma atualizaç�
 
 ![Captura de tela de 2024-06-14 05-37-22](https://github.com/Mareanx/windows-server-/assets/104228036/6632f745-9b63-4bdd-b97f-4967f3183ccd)
 
-> ⚠️ **Importante!!!: em casos de teste em máquina virtual só atualize se tiver espaço alocado em disco suficiente.
+> ⚠️ **Importante!!!**: em casos de teste em máquina virtual só atualize se tiver espaço alocado em disco suficiente.
 
 
 ![Captura de tela de 2024-06-14 05-44-38](https://github.com/Mareanx/windows-server-/assets/104228036/80e0ff2f-bdc3-4be6-bae8-151b0f9af35e)
