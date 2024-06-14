@@ -28,6 +28,9 @@ Ao navegar por esta Wiki, você mergulhará em informações detalhadas e recurs
 * Armazenamento: SSD de 512GB PCIe NVMe M.2
 
 
+***
+
+
 ## 4.Configurando a Máquina Virtual
 
  O primeiro passo para estabelecer o servidor é preparar a nossa máquina virtual para virtualização. Para isso, é necessário acessar a opção "Novo" para iniciar o processo de configuração da máquina virtual.
@@ -73,6 +76,8 @@ Agora basta clicar em "acrescentar" e selecionar a ISO a partir do local ela foi
 ![Captura de tela de 2024-06-13 16-59-50](https://github.com/Mareanx/windows-server-/assets/104228036/97369355-68ad-4ab4-a8da-c7be15bb550d)
 
  > ### ⚠️ **Importante!!: caso a ISO não seja reconhecida inicialmente será necessário renomear o nome do arquivo deixando o .ISO minúsculo, assim como está representado na imagem**
+
+***
 
 ## 5.Inicializando a Virtualização da ISO
 
