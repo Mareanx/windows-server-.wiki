@@ -305,3 +305,8 @@ Minhas configurações ficaram da seguinte maneira:
 * Usar o DNS alternativo (1.1.1.1) da Cloudflare pode ser uma escolha válida como backup para o DNS local. Isso garante que, se o servidor não puder resolver um nome de domínio usando seu próprio serviço de DNS local, ele tentará usar o DNS público da Cloudflare para obter essa resolução.
 
 ![Captura de tela de 2024-06-15 19-40-30](https://github.com/Mareanx/windows-server-/assets/104228036/ee3e7476-5b4d-4f13-a25a-c6030da3644c)
+
+Com todas as configurações feitas, clique em "Ok"
+
+#### :face_with_head_bandage:  Considerações Importantes  
+> 
