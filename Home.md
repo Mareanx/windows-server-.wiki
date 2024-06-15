@@ -247,6 +247,61 @@ Em seguida aperte em "Ok" novamente para fechar a janela e concluir o processo d
 
 ***
 
-
 ### Configurando o IP
 
+Agora vamos configurar o IP. Para isso, vá até "Ethernet".
+
+![Captura de tela de 2024-06-15 18-56-18](https://github.com/Mareanx/windows-server-/assets/104228036/648a7bd8-7d91-4ee8-9a56-fd1f64ebf8ad)
+
+Clicando no botão esquerdo do mouse irá aparecer algumas opções
+
+![Captura de tela de 2024-06-15 18-58-02](https://github.com/Mareanx/windows-server-/assets/104228036/b2935f9a-f499-4d61-b675-fc21be286738)
+
+Vá até properties 
+
+![Captura de tela de 2024-06-15 18-58-28](https://github.com/Mareanx/windows-server-/assets/104228036/913aac19-4721-4ee2-a920-287c6fcb7a92)
+
+
+![Captura de tela de 2024-06-15 19-02-19](https://github.com/Mareanx/windows-server-/assets/104228036/29627a6f-6fd5-4c30-b89d-401ba173fa63)
+
+Procure **IPV4** e vá até properties novamente
+
+
+![Captura de tela de 2024-06-15 19-05-05](https://github.com/Mareanx/windows-server-/assets/104228036/9eadc1c8-7db5-426c-b0ee-f0b7a0b0ada2)
+
+![Captura de tela de 2024-06-15 19-05-25](https://github.com/Mareanx/windows-server-/assets/104228036/5f0fd764-74a6-4244-a44c-df2667e9f806)
+
+Para um servidor, algumas considerações específicas devem ser feitas em relação às configurações de rede
+
+Minhas configurações ficaram da seguinte maneira: 
+
+|   endereço ip |  192.168.1.100  |
+| ------------ | ------------ |
+|  **máscara de sub-rede** | **255.255.255.0**  |
+|  **gateway padrão** | **192.168.1.1**  |
+|  **DNS preferencial** | **127.0.0.1**  |
+|  **DNS alternativo** | **1.1.1.1**  |
+
+#### Considerações sobre as configurações de IP
+
+1. **Endereço IP (192.168.1.100):**
+
+* Para um servidor, é importante atribuir um endereço IP estático que não mude frequentemente, para garantir que outros dispositivos na rede possam se conectar a ele de forma consistente. O endereço IP escolhido (192.168.1.100) é adequado, desde que seja configurado como estático no servidor e não seja usado por outros dispositivos.
+
+2. **Máscara de Sub-rede (255.255.255.0):**
+
+* A máscara de sub-rede 255.255.255.0 é comum em redes locais e permite que o servidor se comunique com outros dispositivos na mesma rede local (192.168.1.x). Certifique-se de que todos os dispositivos na mesma rede tenham a mesma máscara de sub-rede para uma comunicação adequada.
+
+3. **Gateway Padrão (192.168.1.1):**
+
+* O gateway padrão (192.168.1.1) deve ser configurado corretamente para que o servidor possa acessar redes externas, como a Internet, se necessário. Certifique-se de que o roteador ou dispositivo associado a esse endereço esteja configurado corretamente para rotear o tráfego do servidor para fora da rede local, se necessário.
+
+4. **DNS Preferencial (127.0.0.1):**
+
+* Configurar o DNS preferencial como 127.0.0.1 significa que o servidor usará seu próprio serviço de DNS local para resolver nomes de domínio. Isso pode ser adequado se o servidor estiver executando um serviço de DNS local para resolução de nomes dentro da rede.
+
+5. **DNS Alternativo (1.1.1.1):**
+
+* Usar o DNS alternativo (1.1.1.1) da Cloudflare pode ser uma escolha válida como backup para o DNS local. Isso garante que, se o servidor não puder resolver um nome de domínio usando seu próprio serviço de DNS local, ele tentará usar o DNS público da Cloudflare para obter essa resolução.
+
+![Captura de tela de 2024-06-15 19-40-30](https://github.com/Mareanx/windows-server-/assets/104228036/ee3e7476-5b4d-4f13-a25a-c6030da3644c)
