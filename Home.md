@@ -308,5 +308,5 @@ Minhas configurações ficaram da seguinte maneira:
 
 Com todas as configurações feitas, clique em "Ok"
 
-#### :face_with_head_bandage:  Considerações Importantes  
+#### :small_red_triangle:  Considerações Importantes  
 > 
