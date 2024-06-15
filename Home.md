@@ -227,12 +227,26 @@ Agora vá até **Internet Time** e clique em **Change Settings**
 
 ![Captura de tela de 2024-06-14 18-17-59](https://github.com/Mareanx/windows-server-/assets/104228036/35d1eb80-c216-45ab-a6f9-7f41bba9f421)
 
-Vamos alterar o servidor do **time.windows.com** pelo  **time.nist.gov** e
-
+Vamos alterar o servidor do **time.windows.com** para **time.nist.gov** porque o servidor da NIST (Instituto Nacional de Padrões e Tecnologia dos Estados Unidos) é frequentemente preferido devido à sua precisão e confiabilidade na sincronização de tempo. Ele fornece serviços de tempo via Internet usando o protocolo Network Time Protocol (NTP), o que é crucial para manter a precisão do relógio do seu sistema, especialmente se você precisa de sincronização precisa para aplicações sensíveis ao tempo ou para garantir que os registros de data e hora sejam precisos em computadores e redes.
 
 ![Captura de tela de 2024-06-14 18-56-45](https://github.com/Mareanx/windows-server-/assets/104228036/5d42041a-01f6-4a91-b6c2-2e55fd2669c5)
 
 
+![Captura de tela de 2024-06-15 18-46-22](https://github.com/Mareanx/windows-server-/assets/104228036/753a3358-b110-4b25-99e6-75c4edebe0a6)
+
+Após concluir a alteração, clique em "OK".
 
 
+![Captura de tela de 2024-06-15 18-47-41](https://github.com/Mareanx/windows-server-/assets/104228036/00e66405-be58-44c7-918a-d924de95bf22)
+
+Em seguida aperte em "Ok" novamente para fechar a janela e concluir o processo de alteração. 
+
+
+![Captura de tela de 2024-06-15 18-50-09](https://github.com/Mareanx/windows-server-/assets/104228036/41e2d399-981a-42e6-bff8-f2c157afcc1e)
+
+
+***
+
+
+### Configurando o IP
 
