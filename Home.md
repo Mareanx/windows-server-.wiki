@@ -308,5 +308,18 @@ Minhas configurações ficaram da seguinte maneira:
 
 Com todas as configurações feitas, clique em "Ok"
 
-#### :small_red_triangle:  Considerações Importantes  
-> 
+#### Considerações de Segurança para Servidores Windows
+Ao configurar e manter um servidor Windows, é essencial adotar práticas de segurança rigorosas para proteger dados sensíveis, garantir a estabilidade operacional e prevenir ataques cibernéticos. Aqui estão algumas considerações fundamentais:
+
+**Windows Defender e Windows Firewall**
+> O Windows Defender é uma ferramenta antivírus integrada que oferece proteção contra malware, vírus e outras ameaças. Manter o Windows Defender ativado e configurado para atualizações automáticas é crucial para manter seu servidor protegido contra ameaças emergentes.
+
+> O Windows Firewall controla o tráfego de rede, filtrando conexões não autorizadas e protegendo o servidor contra invasões. Desativar o firewall pode expor seu servidor a ataques, portanto, é recomendável mantê-lo ativado e configurado conforme as políticas de segurança da rede.
+
+**IE Enhanced Security Configuration**
+> A configuração de segurança aprimorada do Internet Explorer reforça a proteção contra sites maliciosos e downloads não seguros, restringindo a atividade do navegador em zonas de segurança específicas. Manter essa configuração ativada ajuda a mitigar riscos associados ao uso da web no servidor.
+
+**Atualizações de Software**
+> Manter seu servidor Windows atualizado é fundamental para corrigir vulnerabilidades de segurança, melhorar o desempenho e garantir a compatibilidade com novos softwares e serviços. Configurar atualizações automáticas ou realizar verificações regulares por novas atualizações são práticas recomendadas para mitigar riscos de segurança.
+
+
