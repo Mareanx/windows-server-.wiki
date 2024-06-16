@@ -546,3 +546,12 @@ Tudo Ok
 
 ![Captura de tela de 2024-06-16 10-50-37](https://github.com/Mareanx/windows-server-/assets/104228036/2e177e8b-a104-40c1-a5bf-f3d809e83862)
 
+Agora vamos criar nosso certificado ssl auto assinado
+
+
+[Gravação de tela de 16-06-2024 10:54:18.webm](https://github.com/Mareanx/windows-server-/assets/104228036/2489a376-6f05-4224-9efd-21e4fe9a558f)
+
+Vamos adicionar esse certificado a nosso web site: 
+
+[Gravação de tela de 16-06-2024 10:57:53.webm](https://github.com/Mareanx/windows-server-/assets/104228036/8222b960-76bb-4e8e-9525-71b2f155325a)
+
