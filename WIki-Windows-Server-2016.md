@@ -564,3 +564,7 @@ Quando um certificado é autoassinado, sem autenticação por uma autoridade cer
 Aqui podemos ver nosso certificado: 
 
 ![Captura de tela de 2024-06-16 11-04-58](https://github.com/Mareanx/windows-server-/assets/104228036/a4925f33-f142-49de-bcf0-b9df659e467f)
+
+Pra finalizar vamos em **IP adress and Domain Restrictions**, lá podemos adicionar ou remover domínios.
+
+[Gravação de tela de 16-06-2024 12:15:43.webm](https://github.com/Mareanx/windows-server-/assets/104228036/b20a3b3b-01bd-4a9c-97d7-d14715d2acd0)
