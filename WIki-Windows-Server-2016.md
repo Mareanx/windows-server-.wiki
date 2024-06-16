@@ -598,5 +598,5 @@ O Samba é uma implementação de software livre do protocolo SMB/CIFS, projetad
 
 * Além do SMB/CIFS, suporta protocolos como LDAP, Kerberos e DNS, essenciais para integração e segurança na rede.
 
-### Instalação
+### **10.3 Instalação**
 
