@@ -683,3 +683,28 @@ O "File Screens Management" e "File Screens" são recursos essenciais para admin
 **Configuração de Alertas e Notificações:**
 > Os administradores podem configurar alertas e notificações automáticas quando tentativas de violação das regras são detectadas.
 Isso ajuda na detecção precoce de atividades suspeitas ou não conformes, permitindo uma resposta rápida e mitigação de potenciais ameaças.
+
+![Captura de tela de 2024-06-16 13-37-16](https://github.com/Mareanx/windows-server-/assets/104228036/0fda5ab0-9d67-4b06-86b8-a0edffa88c2a)
+
+![Captura de tela de 2024-06-16 13-37-28](https://github.com/Mareanx/windows-server-/assets/104228036/b012086e-ab8d-4519-b963-d3c2eb57f2fb)
+
+### File Screens Templates: Simplificando o Controle de Arquivos
+
+Os File Screens Templates são recursos essenciais para administradores de sistemas que precisam aplicar políticas consistentes de controle sobre os tipos de arquivos armazenados em diretórios específicos. Estes templates oferecem opções pré-configuradas que simplificam o processo de implementação de regras de File Screens. Caso necessário, também é possível criar configurações personalizadas para atender às necessidades específicas da organização.
+
+#### **Funcionalidades dos File Screens Templates:**
+
+**Configurações Prontas para Uso:**
+> Os templates oferecem opções pré-definidas que podem ser aplicadas diretamente para impor restrições comuns sobre os tipos de arquivos permitidos ou bloqueados em diretórios. Isso proporciona uma maneira rápida e fácil de implementar políticas de segurança consistentes em toda a infraestrutura de armazenamento.
+
+**Criação de Templates Personalizados:**
+> Caso as configurações pré-definidas não atendam às necessidades específicas da organização, os administradores podem criar seus próprios templates personalizados.
+> Este processo envolve a definição de regras detalhadas, como permitir apenas certos tipos de arquivos ou bloquear tipos específicos que representem potenciais ameaças de segurança.
+
+**Flexibilidade na Implementação:**
+> Os templates permitem que as políticas de File Screens sejam facilmente replicadas e ajustadas conforme necessário em diferentes diretórios ou unidades de armazenamento.
+> Isso garante consistência na aplicação das regras de segurança de dados em toda a organização, independentemente do tamanho ou complexidade da infraestrutura de TI.
+
+![Captura de tela de 2024-06-16 13-39-17](https://github.com/Mareanx/windows-server-/assets/104228036/5864820d-9e39-49d6-8d69-678f62a14c96)
+
+
