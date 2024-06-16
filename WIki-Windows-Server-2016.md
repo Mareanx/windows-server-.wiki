@@ -555,3 +555,11 @@ Vamos adicionar esse certificado a nosso web site:
 
 [Gravação de tela de 16-06-2024 10:57:53.webm](https://github.com/Mareanx/windows-server-/assets/104228036/8222b960-76bb-4e8e-9525-71b2f155325a)
 
+Quando um certificado é autoassinado, sem autenticação por uma autoridade certificadora reconhecida, os navegadores podem considerar o site como inseguro. No entanto, é possível prosseguir com segurança, basta clicar em "continue to this website"
+
+![Captura de tela de 2024-06-16 11-01-54](https://github.com/Mareanx/windows-server-/assets/104228036/b0cc5685-7f47-4aa6-b079-e1888b73c7e2)
+
+![Captura de tela de 2024-06-16 11-02-06](https://github.com/Mareanx/windows-server-/assets/104228036/4ebf3660-683b-4ef5-a5ed-f0aee4386eb3)
+
+
+
