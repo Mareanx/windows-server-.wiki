@@ -356,3 +356,106 @@ O FTP é um protocolo padrão para transferência de arquivos entre sistemas con
 * Segurança de Transferência: Oferece opções de segurança, como autenticação de usuário e transferência criptografada (FTP seguro - FTPS), para proteger dados sensíveis durante a transmissão.
 
 * Integração com o IIS: Pode ser configurado como um serviço adicional no IIS para fornecer funcionalidades de FTP junto com hospedagem web e outros serviços.
+
+
+***
+
+### Instalando
+
+Vá até o **Dashboard**
+
+![Captura de tela de 2024-06-16 07-02-48](https://github.com/Mareanx/windows-server-/assets/104228036/4a243c65-c33a-4fda-9e13-62172279b0dc)
+
+Clique em **Manage** e em seguida clique em  **Add Roles e Features**
+
+![Captura de tela de 2024-06-16 07-04-54](https://github.com/Mareanx/windows-server-/assets/104228036/a857202a-c12d-46e7-b3c4-38a6328c7d84)
+
+Ao clicar em  **Add Roles e Features** irá aparecer algumas recomendações, como já fizemos todas selecione a checkbox com "Skip this page by default" para essa tela não aparecer novamente e em seguida aperte "Next" 
+ 
+![Captura de tela de 2024-06-16 07-22-49](https://github.com/Mareanx/windows-server-/assets/104228036/b943262c-fe59-4ff5-8a39-7844d8665e6f)
+
+![Captura de tela de 2024-06-16 07-27-05](https://github.com/Mareanx/windows-server-/assets/104228036/52e0ccd4-238e-4f0f-8eb1-aad91c7244ff)
+
+Como a instalação será feita na nossa máquina local vamos clicar em "Next" novamente
+
+![Captura de tela de 2024-06-16 07-29-14](https://github.com/Mareanx/windows-server-/assets/104228036/bf268c96-34b1-4744-b5e4-c10a0cb72075)
+
+Agora você deverá selecionar em qual servidor a instalação será feita, como é no nosso servidor clique em "Next" 
+
+![Captura de tela de 2024-06-16 07-30-26](https://github.com/Mareanx/windows-server-/assets/104228036/30d71dee-eaf7-407a-ac6f-0418fa27bd46)
+
+Nesse momento irá aparecer uma lista de todas as funções que estão disponíveis para nosso servidor, cada uma dessas funções tem uma pequena descrição ao lado, como nosso objetivo é instalar o IIS, vamos selecionar ele 
+
+![Captura de tela de 2024-06-16 07-35-27](https://github.com/Mareanx/windows-server-/assets/104228036/436d09ca-a9bc-4ecc-8fde-343179b9da6e)
+
+
+![Captura de tela de 2024-06-16 07-36-01](https://github.com/Mareanx/windows-server-/assets/104228036/7e180409-18db-4b83-b2d1-4ce8e0916472)
+
+Clique em "Add Features"
+
+![Captura de tela de 2024-06-16 07-36-01](https://github.com/Mareanx/windows-server-/assets/104228036/9228574d-f295-4c4f-ba8d-99696f72442b)
+
+e em seguida clique em "Next" 
+
+![Captura de tela de 2024-06-16 07-39-10](https://github.com/Mareanx/windows-server-/assets/104228036/ba981c38-5aa5-4cec-a3d9-fe07b9086f80)
+
+Após clicar em "Next" irá aparecer uma lista de features caso seja preciso, caso não seja, basta prosseguir normalmente em "Next"
+
+![Captura de tela de 2024-06-16 07-40-41](https://github.com/Mareanx/windows-server-/assets/104228036/9c861a76-2aca-42cc-b39f-2e1145ee19dc)
+
+Ao prosseguir irá aparecer um resumo sobre o serviço que estamos instalando 
+
+![Captura de tela de 2024-06-16 07-40-51](https://github.com/Mareanx/windows-server-/assets/104228036/e28a7e2f-29b0-4c96-a627-6d8dc75cb311)
+
+Clique em "Next", a partir desse ponto vai aparecer uma lista de recursos que vamos instalar junto da nossa função 
+
+![Captura de tela de 2024-06-16 07-44-43](https://github.com/Mareanx/windows-server-/assets/104228036/7d08b927-a603-4e78-98ad-6f6176e6870e)
+
+Selecione os recursos desejados, incluindo **FTP** para ser instalado junto 
+
+![Captura de tela de 2024-06-16 07-47-29](https://github.com/Mareanx/windows-server-/assets/104228036/d37ef6e7-5aaa-4bbf-aefc-04d2ea9be55c)
+
+![Captura de tela de 2024-06-16 07-48-09](https://github.com/Mareanx/windows-server-/assets/104228036/48f2a859-962b-46f2-b45e-da09eb3d885c)
+
+![Captura de tela de 2024-06-16 07-48-33](https://github.com/Mareanx/windows-server-/assets/104228036/a7802d88-3cf8-464f-9747-14e591884212)
+
+Agora aperte em "Next" e aparecerá um resumo da instalação
+
+![Captura de tela de 2024-06-16 07-53-11](https://github.com/Mareanx/windows-server-/assets/104228036/4902a654-d77d-493e-8dae-07a655c9bc67)
+
+Antes de prosseguirmos para a próxima parte do tutorial, iremos realizar a exportação das configurações do sistema. Esta etapa é crucial para garantir a transparência e a conformidade em auditorias de sistemas, proporcionando um relatório detalhado de tudo que foi instalado e configurado.
+
+Procure pela opção "Export Configuration Settings" ou similar no menu de configurações.
+
+![Captura de tela de 2024-06-16 07-53-33](https://github.com/Mareanx/windows-server-/assets/104228036/d0e62d89-9755-4d11-b195-df2d2c3d4f70)
+
+Execução da Exportação:
+
+![Captura de tela de 2024-06-16 07-58-19](https://github.com/Mareanx/windows-server-/assets/104228036/4cfc65f0-c390-4923-9e98-2e753ed9acd9)
+
+Salvamento do Relatório:
+Escolha o local onde deseja salvar o arquivo de relatório gerado. Recomenda-se um local seguro e de fácil acesso para referência futura.
+
+![Captura de tela de 2024-06-16 07-59-15](https://github.com/Mareanx/windows-server-/assets/104228036/03e9552c-cdde-4990-999d-c3689a73cd9e)
+
+### **Benefícios da Exportação de Configurações:**
+
+* **Auditoria de Conformidade:** Fornece um registro detalhado de todos os componentes e configurações instalados, facilitando auditorias de conformidade e garantindo a transparência das operações.
+
+* **Backup de Configuração:** Serve como backup das configurações atuais do sistema, permitindo restaurações rápidas em caso de necessidade.
+
+* **Análise de Segurança:** Permite revisar e analisar as configurações para identificar potenciais vulnerabilidades ou áreas que necessitem de ajustes de segurança.
+
+**Realizando a exportação das configurações do sistema de forma regular, você fortalece a governança de TI e assegura que seu ambiente esteja configurado de maneira adequada e segura para operações contínuas.**
+
+Depois de Salvar o arquivo clique em **"Install"**
+
+![Captura de tela de 2024-06-16 08-04-29](https://github.com/Mareanx/windows-server-/assets/104228036/6c832727-29c7-4a27-ad21-76bb0baf3cfa)
+
+![Captura de tela de 2024-06-16 08-04-37](https://github.com/Mareanx/windows-server-/assets/104228036/d5972031-e936-4c7e-8371-945181782d79)
+
+![Captura de tela de 2024-06-16 08-04-43](https://github.com/Mareanx/windows-server-/assets/104228036/eb64d32e-db42-4565-aa7b-e296cfcbe7e5)
+
+
+
+
