@@ -2,7 +2,7 @@
 <img src="https://i.pinimg.com/736x/17/80/e2/1780e2a5db25aff5fd9ed38b1be533c6.jpg" width=1100px alt="Alt Text">
 </p>
 
-## 1.Introdução 
+## 1. Introdução 
 
 Bem-vindo à Wiki desenvolvida como parte do trabalho da disciplina de Redes II, oferecida no curso de Ciência da Computação do IFMA e ministrada pelo Professor Paulo Henrique. Esta plataforma foi cuidadosamente concebida com o propósito central de registrar minuciosamente todas as etapas da implementação do Windows Server. Seja você um iniciante curioso ou um entusiasta experiente, aqui encontrará um recurso abrangente e de fácil acesso para entender e dominar os meandros desse sistema operacional essencial em ambientes de rede.
 
@@ -11,7 +11,7 @@ Ao navegar por esta Wiki, você mergulhará em informações detalhadas e recurs
 
 ***
 
-## 2.Recursos utilizados:
+## 2. Recursos utilizados:
 * **Máquina Virtual (VM):** Utilizar uma plataforma de virtualização, como VMware Workstation, VirtualBox ou Hyper-V, para criar uma máquina virtual onde o Windows Server 2016 será instalado e configurado. A VM permite simular um ambiente de servidor sem a necessidade de hardware físico dedicado.
 > **link para download da Máquina Virtual**: https://www.virtualbox.org/wiki/Downloads
 
@@ -21,17 +21,18 @@ Ao navegar por esta Wiki, você mergulhará em informações detalhadas e recurs
 
 
 ***
-## 3.Especificação do Computador: 
+## 3. Especificação do Computador: 
 * 13ª geração Intel® Core™ i5-13450HX (10-core, cache de 20MB, até 4.6GHz)
 * Memória RAM: 16GB DDR5 (2x8GB) 4800MT/s
 * Placa de Vídeo: NVIDIA® GeForce® RTX™ 3050, 6GB GDDR6
 * Armazenamento: SSD de 512GB PCIe NVMe M.2
+* Sistema Operacional: Linux Ubuntu 22.04
 
 
 ***
 
 
-## 4.Configurando a Máquina Virtual
+## 4. Configurando a Máquina Virtual
 
  O primeiro passo para estabelecer o servidor é preparar a nossa máquina virtual para virtualização. Para isso, é necessário acessar a opção "Novo" para iniciar o processo de configuração da máquina virtual.
 
@@ -79,7 +80,7 @@ Agora basta clicar em "acrescentar" e selecionar a ISO a partir do local ela foi
 
 ***
 
-## 5.Inicializando a Virtualização da ISO
+## 5. Inicializando a Virtualização da ISO
 
 Após finalizar os passos anteriores você terá a seguinte tela: 
 
@@ -103,7 +104,7 @@ Nesse caso como eu queria com interface gráfica eu optei pela segunda opção
 ***
 
 
-## 6.Personalizando configurações
+## 6. Personalizando configurações
 
 
 Após a conclusão dos passos anteriores você terá a seguinte tela: 
@@ -120,7 +121,7 @@ Prontinho, o passo de virtualização está completo
 ***
 
 
-## 7.Visão Geral
+## 7. Visão Geral
 
 Após seguir todas as instruções anteriores, você será apresentado à seguinte tela inicial.
 
@@ -154,7 +155,7 @@ Na barra localizada no canto direito da tela teremos os serviços que usaremos d
 
 ***
 
-## 8.Atualizando
+## 8. Atualizando
 
 Antes de prosseguir com as configurações, é necessário fazer uma atualização, essa etapa tem grande importância, o windows desatualizado fica propenso a ataque de invasores, para isso vamos até windows update (basta ir na barra de pesquisa do windows e procurar pelo nome).
 
@@ -308,7 +309,7 @@ Minhas configurações ficaram da seguinte maneira:
 
 Com todas as configurações feitas, clique em "Ok"
 
-#### Considerações de Segurança para Servidores Windows
+#### ⚠️ Considerações de Segurança para Servidores Windows
 Ao configurar e manter um servidor Windows, é essencial adotar práticas de segurança rigorosas para proteger dados sensíveis, garantir a estabilidade operacional e prevenir ataques cibernéticos. Aqui estão algumas considerações fundamentais:
 
 **Windows Defender e Windows Firewall**
