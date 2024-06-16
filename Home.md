@@ -325,7 +325,7 @@ Ao configurar e manter um servidor Windows, é essencial adotar práticas de seg
 
 ***
 
-## Serviços IIS e FTP em Servidores Windows
+## 9.Serviços IIS e FTP em Servidores Windows
 
 O Internet Information Services (IIS) e o File Transfer Protocol (FTP) são componentes essenciais em ambientes de servidor Windows, oferecendo funcionalidades críticas para hospedagem web e transferência de arquivos. Aqui estão detalhes importantes sobre esses serviços:
 
