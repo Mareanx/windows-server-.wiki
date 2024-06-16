@@ -710,6 +710,8 @@ Os File Screens Templates são recursos essenciais para administradores de siste
 ![Captura de tela de 2024-06-16 13-47-29](https://github.com/Mareanx/windows-server-/assets/104228036/a3a24542-103b-48f9-90c5-8be878edf17f)
 
 
+### **Reports Storage Management**
+
 Agora, no Reports Storage Management, configuramos os relatórios que o servidor irá gerar sobre as atividades registradas, o que é crucial para auditoria em caso de problemas.
 
 **Configurações Disponíveis:**
@@ -724,6 +726,7 @@ Agora, no Reports Storage Management, configuramos os relatórios que o servidor
 > Essas funcionalidades são essenciais para garantir a monitoração eficaz e a conformidade através dos registros detalhados fornecidos pelo servidor.
 
 
+[Gravação de tela de 16-06-2024 13:53:10.webm](https://github.com/Mareanx/windows-server-/assets/104228036/ba12c668-fff0-4a2d-b9db-33d94ff73b21)
 
 
 
