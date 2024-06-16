@@ -578,7 +578,7 @@ Pra finalizar vamos em **IP adress and Domain Restrictions**, lá podemos adicio
 
 O Samba é uma implementação de software livre do protocolo SMB/CIFS, projetada principalmente para sistemas operacionais Unix-like, como Linux. Este serviço é fundamental para facilitar a interoperabilidade entre sistemas Linux/Unix e plataformas Windows, permitindo o compartilhamento eficiente de arquivos e recursos de rede em ambientes mistos.
 
-### **Funcionalidades Principais do Samba:**
+### **10.2 Funcionalidades Principais do Samba:**
 
 **Compartilhamento de Arquivos e Recursos:**
 * Permite compartilhar diretórios e arquivos entre computadores em uma rede local.
@@ -597,4 +597,6 @@ O Samba é uma implementação de software livre do protocolo SMB/CIFS, projetad
 > **Suporte a Protocolos de Rede:**
 
 * Além do SMB/CIFS, suporta protocolos como LDAP, Kerberos e DNS, essenciais para integração e segurança na rede.
+
+### Instalação
 
