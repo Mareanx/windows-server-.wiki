@@ -561,5 +561,6 @@ Quando um certificado é autoassinado, sem autenticação por uma autoridade cer
 
 ![Captura de tela de 2024-06-16 11-02-06](https://github.com/Mareanx/windows-server-/assets/104228036/4ebf3660-683b-4ef5-a5ed-f0aee4386eb3)
 
+Aqui podemos ver nosso certificado: 
 
-
+![Captura de tela de 2024-06-16 11-04-58](https://github.com/Mareanx/windows-server-/assets/104228036/a4925f33-f142-49de-bcf0-b9df659e467f)
