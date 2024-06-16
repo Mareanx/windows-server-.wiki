@@ -1246,10 +1246,35 @@ Agora finalize em "finish":
 
 Pronto, agora é possível ver a porta que acabamos de adicionar: 
 
-
 ![Captura de tela de 2024-06-16 19-27-24](https://github.com/Mareanx/windows-server-/assets/104228036/d27cbcea-5871-449b-8d16-8fb311baceec)
 
+A próxima configuração a ser feita, vai ser a adição de um drive para nossa impressora, para isso vá em Drivers e depois em Add: 
 
+
+![Captura de tela de 2024-06-16 19-31-38](https://github.com/Mareanx/windows-server-/assets/104228036/436acc71-1028-41f8-bba6-208da7978057)
+
+
+![Captura de tela de 2024-06-16 19-31-42](https://github.com/Mareanx/windows-server-/assets/104228036/70fd517e-d6c0-4ede-9542-3cf0cf01ffcd)
+
+Clique em "Next": 
+
+![Captura de tela de 2024-06-16 19-31-42](https://github.com/Mareanx/windows-server-/assets/104228036/6981b1c1-7a94-421b-9b28-fe4bb8202fdd)
+
+No meu caso eu selecionei a opção de x64: 
+
+![Captura de tela de 2024-06-16 19-33-57](https://github.com/Mareanx/windows-server-/assets/104228036/b1a6a63b-6373-4bad-84fd-1953340cfffd)
+
+Vá em "Next" novamente: 
+
+![Captura de tela de 2024-06-16 19-35-55](https://github.com/Mareanx/windows-server-/assets/104228036/751bc9cb-956a-4f79-b44d-ec070a2bd8bc)
+
+No Print Management, você pode selecionar e instalar drivers de impressora diretamente do servidor, que já possui uma variedade de drivers disponíveis. Escolhi um dos drivers pré-existentes para instalação. Vá em "Next" 
+
+![Captura de tela de 2024-06-16 19-37-08](https://github.com/Mareanx/windows-server-/assets/104228036/3a6e4c63-a566-4f9e-8cc0-6d97b4914b4d)
+
+e agora em "Finish", com isso podemos ver o drive que acabamos de instalar: 
+
+![Captura de tela de 2024-06-16 19-37-15](https://github.com/Mareanx/windows-server-/assets/104228036/b7e252e5-60ef-485d-b368-220a01446421)
 
 
 
