@@ -600,3 +600,38 @@ O Samba é uma implementação de software livre do protocolo SMB/CIFS, projetad
 
 ### **10.3 Instalação**
 
+Se você seguir os passos do vídeo, o serviço será instalado corretamente. Certifique-se de acompanhar cada etapa com atenção para garantir uma configuração adequada e funcional do serviço conforme demonstrado no vídeo.
+
+[Gravação de tela de 16-06-2024 12:43:41.webm](https://github.com/Mareanx/windows-server-/assets/104228036/eac79219-93fd-42b0-949e-ff49dcd75648)
+
+### **Configuração**
+
+Para fazer as configurações necessárias vamos até Tools e em seguida clique em File Server Resource Manager aonde você terá a seguinte tela: 
+
+![Captura de tela de 2024-06-16 13-19-12](https://github.com/Mareanx/windows-server-/assets/104228036/84152cf4-f108-4454-bc84-7e58423ad255)
+
+![Captura de tela de 2024-06-16 13-19-55](https://github.com/Mareanx/windows-server-/assets/104228036/c9a6d46d-38ce-4079-a7ad-ea6c814fc51f)
+
+É nessa tela que faremos todas as configurações necessárias. 
+
+#### Gerenciamento de Quotas no Sistema de Arquivos
+
+O Gerenciamento de Quotas permite aos administradores de sistema definir limites de utilização de recursos para pastas específicas, controlando, por exemplo, a quantidade máxima de espaço que uma pasta pode conter. Esta funcionalidade é essencial para manter o controle sobre o uso de armazenamento e evitar que um único usuário ou aplicativo monopolize os recursos do sistema.
+
+#####**Funcionalidades do Gerenciamento de Quotas:**
+
+**Definição de Limites de Armazenamento:**
+> Permite estabelecer limites precisos de espaço em disco para diretórios específicos.
+Os limites podem ser configurados em termos de MB, GB ou qualquer unidade de medida de armazenamento adequada às necessidades do ambiente.
+
+**Controle Granular por Usuário ou Grupo:**
+> As quotas podem ser aplicadas a usuários individuais ou a grupos, proporcionando flexibilidade na administração de recursos compartilhados.
+Isso permite ajustar as políticas de uso de espaço conforme as exigências organizacionais e de segurança.
+
+**Monitoramento e Relatórios:**
+> Facilita o acompanhamento do uso de armazenamento por diretório, usuário ou grupo.
+Relatórios detalhados ajudam os administradores a entender padrões de uso e tomar decisões informadas sobre a alocação de recursos.
+
+**Implementação em Ambientes Corporativos:**
+> O Gerenciamento de Quotas é especialmente útil em ambientes corporativos onde o controle de custos e o uso eficiente de recursos de TI são fundamentais.
+> É parte integrante das práticas de governança de dados e conformidade regulatória.
