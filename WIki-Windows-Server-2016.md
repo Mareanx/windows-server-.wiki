@@ -568,3 +568,33 @@ Aqui podemos ver nosso certificado:
 Pra finalizar vamos em **IP adress and Domain Restrictions**, lá podemos adicionar ou remover domínios.
 
 [Gravação de tela de 16-06-2024 12:15:43.webm](https://github.com/Mareanx/windows-server-/assets/104228036/b20a3b3b-01bd-4a9c-97d7-d14715d2acd0)
+
+
+***
+
+## 10. Implementação e Funcionalidades do Samba no Servidor Windows Server
+
+### **Sobre**
+
+O Samba é uma implementação de software livre do protocolo SMB/CIFS, projetada principalmente para sistemas operacionais Unix-like, como Linux. Este serviço é fundamental para facilitar a interoperabilidade entre sistemas Linux/Unix e plataformas Windows, permitindo o compartilhamento eficiente de arquivos e recursos de rede em ambientes mistos.
+
+### **Funcionalidades Principais do Samba:**
+
+**Compartilhamento de Arquivos e Recursos:**
+* Permite compartilhar diretórios e arquivos entre computadores em uma rede local.
+* Oferece controle de acesso baseado em permissões para garantir a segurança dos dados compartilhados.
+
+> **Integração com Sistemas Windows:**
+
+* Facilita a integração de sistemas Unix-like como membros de domínios Windows.
+* Utiliza o protocolo SMB/CIFS para assegurar a compatibilidade e o acesso transparente aos recursos compartilhados.
+
+> **Funcionalidade de Servidor de Domínio:**
+
+* Pode ser configurado como um controlador de domínio, proporcionando funções similares ao Active Directory da Microsoft.
+* Suporta autenticação centralizada de usuários, gerenciamento de políticas e outras funcionalidades administrativas.
+
+> **Suporte a Protocolos de Rede:**
+
+* Além do SMB/CIFS, suporta protocolos como LDAP, Kerberos e DNS, essenciais para integração e segurança na rede.
+
