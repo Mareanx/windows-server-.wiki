@@ -707,4 +707,26 @@ Os File Screens Templates são recursos essenciais para administradores de siste
 
 ![Captura de tela de 2024-06-16 13-39-17](https://github.com/Mareanx/windows-server-/assets/104228036/5864820d-9e39-49d6-8d69-678f62a14c96)
 
+![Captura de tela de 2024-06-16 13-47-29](https://github.com/Mareanx/windows-server-/assets/104228036/a3a24542-103b-48f9-90c5-8be878edf17f)
+
+
+Agora, no Reports Storage Management, configuramos os relatórios que o servidor irá gerar sobre as atividades registradas, o que é crucial para auditoria em caso de problemas.
+
+**Configurações Disponíveis:**
+> Local de Armazenamento dos Relatórios: Permite especificar o local para armazenar os relatórios, que pode ser um caminho local ou um caminho de rede compartilhado.
+
+> Agendamento de Relatórios: Configura agendamentos para a geração automática de relatórios sobre o uso e as cotas de arquivos, que são executados periodicamente conforme configurado.
+
+> Configuração de Notificações: Habilita notificações por e-mail para alertar administradores sobre eventos específicos relacionados ao uso e às cotas de arquivos. Por exemplo, notificações podem ser configuradas para avisar quando uma cota de arquivo atingir um limite específico.
+
+> Personalização de Relatórios: Oferece opções para personalizar os relatórios gerados pelo Gerenciador de Recursos de Servidor de Arquivos. Isso inclui a seleção de tipos de relatórios, especificação dos dados a serem incluídos e personalização do formato dos relatórios.
+
+> Essas funcionalidades são essenciais para garantir a monitoração eficaz e a conformidade através dos registros detalhados fornecidos pelo servidor.
+
+
+
+
+
+
+
 
