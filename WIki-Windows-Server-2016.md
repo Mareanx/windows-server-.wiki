@@ -1276,6 +1276,59 @@ e agora em "Finish", com isso podemos ver o drive que acabamos de instalar:
 
 ![Captura de tela de 2024-06-16 19-37-15](https://github.com/Mareanx/windows-server-/assets/104228036/b7e252e5-60ef-485d-b368-220a01446421)
 
+Seguindo a página web **127.0.0.1/printers/**, podemos ver que a função está funcionando corretamente, porém não temos nenhuma impressora, logo está vazio: 
+
+![Captura de tela de 2024-06-16 19-44-38](https://github.com/Mareanx/windows-server-/assets/104228036/24ac7849-120c-4ee8-9cd0-db1fc50a37e9)
+
+Vamos adicionar uma impressora: clique com o botão direito em "Printers" e depois em "Add Printer".
+
+
+![Captura de tela de 2024-06-16 19-47-00](https://github.com/Mareanx/windows-server-/assets/104228036/9445907d-8df3-44d0-b652-ad86a5d0edc6)
+
+
+Selecione a segunda opção para adicionar uma impressora usando uma porta existente
+
+![Captura de tela de 2024-06-16 19-47-46](https://github.com/Mareanx/windows-server-/assets/104228036/c2800280-71a5-442d-8c70-7ba1b70e2a97)
+
+Agora clique em Install a New Driver para instalar um novo drive para nossa impressora. 
+
+
+![Captura de tela de 2024-06-16 19-49-41](https://github.com/Mareanx/windows-server-/assets/104228036/387c3404-39e4-45c8-a542-72888733ae7e)
+
+Vá em "Next"
+
+![Captura de tela de 2024-06-16 19-50-25](https://github.com/Mareanx/windows-server-/assets/104228036/a558d8d7-db93-484e-9863-f6c64389ff34)
+
+Vá em "Next" novamente até chegar na tela final: 
+
+![Captura de tela de 2024-06-16 19-50-32](https://github.com/Mareanx/windows-server-/assets/104228036/f95b2790-ccad-4471-9516-2a8aa0286431)
+
+
+![Captura de tela de 2024-06-16 19-50-37](https://github.com/Mareanx/windows-server-/assets/104228036/5a2508e3-6fd9-4c25-9603-62eaf9c225bd)
+
+Agora vá em "Finish": 
+
+![Captura de tela de 2024-06-16 19-50-44](https://github.com/Mareanx/windows-server-/assets/104228036/cb54fd80-a878-49d2-9682-b9f1d9eaf959)
+
+Atualize  a página web **127.0.0.1/printers/** e você verá nossa nova impressora adicionada lá: 
+
+
+![Captura de tela de 2024-06-16 19-51-32](https://github.com/Mareanx/windows-server-/assets/104228036/c0b9c9c3-9c7a-466a-8d5f-45f1c99593f7)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
