@@ -1161,5 +1161,55 @@ Assim como mostrado nos passoas abaixo:
 ![Captura de tela de 2024-06-16 18-38-51](https://github.com/Mareanx/windows-server-/assets/104228036/e2e7c468-7c9f-499c-b583-3f4ea37e4e09)
 
 
+### Configuração do Servidor de Impressão 
+
+Para configurar e gerenciar a função de servidor de impressão no Windows Server, vá em Tools e em seguida vá até Print Management (Gerenciamento de Impressão). Desta forma: 
+
+
+![Captura de tela de 2024-06-16 19-03-02](https://github.com/Mareanx/windows-server-/assets/104228036/cbd48dfd-d221-4079-b8fe-0d0cef740578)
+
+
+![Captura de tela de 2024-06-16 19-03-14](https://github.com/Mareanx/windows-server-/assets/104228036/4b98444f-56f0-42e2-9775-d254b7d00520)
+
+
+![Captura de tela de 2024-06-16 19-03-57](https://github.com/Mareanx/windows-server-/assets/104228036/431a5bfe-b861-47c5-b100-2902774d2e94)
+
+Em um ambiente de Print Server, que é um servidor dedicado ao gerenciamento de impressoras em uma rede, existem várias pastas e configurações importantes:
+
+* **Drivers:** Esta pasta contém os drivers de impressora necessários para cada modelo de impressora suportado pelo servidor. Os drivers são essenciais para permitir que os dispositivos cliente se comuniquem corretamente com as impressoras, garantindo uma impressão eficiente e compatível: 
+
+![Captura de tela de 2024-06-16 19-09-08](https://github.com/Mareanx/windows-server-/assets/104228036/60b461c9-0184-40b7-81c7-012652829cbc)
+
+
+* **Forms:** Aqui são armazenadas todas as configurações de formas de papel disponíveis para impressão. Isso inclui tamanhos padrões de papel, como A4, Carta, Legal, bem como configurações personalizadas para requisitos específicos de impressão.
+
+
+![Captura de tela de 2024-06-16 19-10-30](https://github.com/Mareanx/windows-server-/assets/104228036/51999fb1-ff98-4783-ae7d-4176227b513f)
+
+
+* **Ports:** Esta pasta mantém o registro de todas as portas de comunicação configuradas para cada impressora no servidor. Isso abrange portas físicas (como USB, Ethernet) e portas lógicas configuradas para gerenciar a comunicação e o acesso às impressoras.
+
+
+![Captura de tela de 2024-06-16 19-10-58](https://github.com/Mareanx/windows-server-/assets/104228036/47c8bb25-17c7-4fef-a6a5-2b4b89e9d90d)
+
+
+* **Printers:** Nesta seção são listadas todas as impressoras configuradas no servidor. Cada entrada corresponde a uma impressora física ou virtual, onde são ajustadas configurações específicas, como compartilhamento, permissões de acesso, filas de impressão e configurações de segurança.: 
+
+![Captura de tela de 2024-06-16 19-12-34](https://github.com/Mareanx/windows-server-/assets/104228036/0e2621cc-d8b8-4b89-a91c-d4d522ab863f)
+
+
+Essas pastas e configurações são fundamentais para o funcionamento eficiente e para a administração centralizada das impressoras dentro de um ambiente de rede. Elas permitem que os administradores gerenciem facilmente os drivers, formas de papel, portas e impressoras, garantindo que as operações de impressão sejam suaves e sem problemas para todos os usuários da rede.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
