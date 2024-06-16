@@ -902,7 +902,7 @@ Agora podemos ver a pasta sendo compartilhada.
 ***
 
 
-## Visão Geral do Protocolo DHCP
+## 11. Visão Geral do Protocolo DHCP
 
 Dynamic Host Configuration Protocol (DHCP) é um protocolo fundamental em redes de computadores que facilita a automação da configuração de endereços IP e outros parâmetros de rede para dispositivos conectados. Aqui estão os principais aspectos e funcionalidades do DHCP:
 
