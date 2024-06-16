@@ -752,7 +752,64 @@ Como não tem ninguém usando está vazio.
 
 ![Captura de tela de 2024-06-16 13-58-47](https://github.com/Mareanx/windows-server-/assets/104228036/93080f12-e81a-4763-8e67-0bfc4c71d712)
 
+### Criando uma Pasta Compartilhada no File and Storage Service
+
+Agora, vamos retornar ao gerenciador do servidor e acessar File and Storage Service > Shares para criar nossa pasta compartilhada. Se já houver algumas pastas compartilhadas no seu servidor, elas serão exibidas aqui. No entanto, se estiver começando do zero, esta área estará vazia.
 
 
 
+![Captura de tela de 2024-06-16 14-03-24](https://github.com/Mareanx/windows-server-/assets/104228036/62310439-eb46-4686-ab6f-c8431988459c)
+
+![Captura de tela de 2024-06-16 14-03-34](https://github.com/Mareanx/windows-server-/assets/104228036/50e2e622-92fc-4bd4-855b-f7bbabd616eb)
+
+![Captura de tela de 2024-06-16 14-03-46](https://github.com/Mareanx/windows-server-/assets/104228036/7a986f69-2966-4c41-9590-848f145032f5)
+
+Nesta etapa, vamos optar por criar um compartilhamento SMB - Advanced para acessar todas as configurações disponíveis:
+
+![Captura de tela de 2024-06-16 14-06-24](https://github.com/Mareanx/windows-server-/assets/104228036/547b74ff-8cb2-4361-ba31-7db7ccf5bcc3)
+
+Ao configurar o compartilhamento de pasta, escolha um caminho personalizado seguindo estes passos:
+
+**Selecionando Type a custom path:** Na tela de configuração do compartilhamento, escolha a opção "Type a custom path" para especificar um caminho personalizado para a pasta que deseja compartilhar.
+
+**Clicando em Browser:** Após selecionar "Type a custom path", clique no botão "Browser" para navegar pelo sistema de arquivos e escolher a pasta que deseja compartilhar.
+
+Essa abordagem permite selecionar uma pasta específica que você deseja compartilhar através do SMB - Advanced, garantindo que apenas o conteúdo desejado seja acessível aos usuários autorizados na rede.
+
+![Captura de tela de 2024-06-16 14-08-57](https://github.com/Mareanx/windows-server-/assets/104228036/69821741-14eb-4ff0-b426-9005ad8b60b3)
+
+Vamos prosseguir com a criação da pasta na raiz do sistema e selecioná-la para compartilhamento:
+
+**Criando a Pasta COMPARTILHAMENTO:** Primeiro, na raiz do sistema de arquivos, clique com o botão direito do mouse e selecione "New Folder". Nomeie a pasta como "COMPARTILHAMENTO".
+
+**Selecionando a Pasta: **Após criar a pasta "COMPARTILHAMENTO", avance para o assistente de configuração do compartilhamento. Clique em "Select Folder" para localizar e selecionar a pasta recém-criada.
+
+Este procedimento permitirá configurar a pasta como um compartilhamento SMB - Advanced, proporcionando acesso e controle detalhados sobre o compartilhamento na rede.
+
+![Captura de tela de 2024-06-16 14-11-39](https://github.com/Mareanx/windows-server-/assets/104228036/152b838a-c927-4e5f-905f-b1c46809e4b7)
+
+![Captura de tela de 2024-06-16 14-12-02](https://github.com/Mareanx/windows-server-/assets/104228036/d58b078d-de1b-4a7c-8ca0-4cfb141490ae)
+
+Selecione a pasta e prossiga. 
+
+![Captura de tela de 2024-06-16 14-13-15](https://github.com/Mareanx/windows-server-/assets/104228036/15dd9a6b-4798-4631-83ba-f153243e4918)
+
+Se desejar coloque uma descrição na pasta. 
+
+![Captura de tela de 2024-06-16 14-14-18](https://github.com/Mareanx/windows-server-/assets/104228036/86a19d08-f19d-4135-8236-be5785d0e0cd)
+
+### **Configurando Opções Avançadas do Compartilhamento**
+
+Nesta etapa, vamos configurar as opções avançadas para o compartilhamento SMB - Advanced:
+
+>  **Enable Access-based Enumeration (Habilitar Enumeração Baseada em Acesso):** Essa opção controla a visibilidade dos arquivos e pastas com base nas permissões de acesso dos usuários. Ao habilitá-la, apenas os itens para os quais o usuário tem permissão serão visíveis ao navegar pelo compartilhamento.
+
+> **Allow caching of share (Permitir o cache do compartilhamento):** Permite que os arquivos do compartilhamento sejam armazenados em cache nos clientes que acessam o compartilhamento. Isso pode melhorar significativamente o desempenho e a velocidade de acesso aos arquivos, especialmente em ambientes com muitos acessos repetidos aos mesmos arquivos.
+
+> **Encrypt Data Access (Acesso de Dados Criptografado):** Ao habilitar esta opção, os dados acessados no compartilhamento de pasta serão criptografados durante a transmissão pela rede. Isso ajuda a proteger a confidencialidade dos dados contra interceptações não autorizadas.
+
+Certifique-se de que todas essas opções estejam ativadas de acordo com os requisitos de segurança e desempenho do seu ambiente. Isso garantirá que o compartilhamento de pasta seja configurado com as melhores práticas de segurança e otimização.
+
+
+![Captura de tela de 2024-06-16 14-17-07](https://github.com/Mareanx/windows-server-/assets/104228036/d70e4d63-e5f7-4019-989d-2955bec00b96)
 
