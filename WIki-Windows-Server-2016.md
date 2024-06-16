@@ -946,6 +946,135 @@ Ao instalar o servidor DHCP, é crucial não fechar imediatamente após a conclu
 
 ![Captura de tela de 2024-06-16 15-13-10](https://github.com/Mareanx/windows-server-/assets/104228036/80a6aa76-cdfd-4c21-b4f6-1dbf37c2316c)
 
+### Configurando
+
+Ao acessar as configurações de DHCP em Tools > DHCP, você terá acesso à tela onde pode configurar e gerenciar o servidor DHCP. Aqui estão alguns dos aspectos principais que você pode configurar nesta tela:
+
+> Escopos de DHCP: Defina os escopos de endereços IP que o servidor DHCP distribuirá aos clientes na rede. Isso inclui faixas de endereços IP disponíveis, máscara de sub-rede, gateway padrão e duração dos arrendamentos.
+
+> Opções de Configuração: Configure opções adicionais de rede que serão fornecidas aos clientes DHCP, como servidores DNS, servidores WINS, servidores de tempo (NTP), etc.
+
+> Reservas de IP: Crie reservas de IP para garantir que determinados dispositivos sempre recebam o mesmo endereço IP ao se conectarem à rede.
+
+> Filtros e Exclusões: Configure filtros para excluir determinados dispositivos ou faixas de endereços da distribuição DHCP, se necessário.
+
+> Monitoramento e Logs: Monitore o desempenho do servidor DHCP e revise logs para diagnosticar problemas ou acompanhar atividades.
+
+Certifique-se de revisar e configurar essas opções conforme as necessidades específicas da sua rede para garantir uma distribuição eficiente e segura de endereços IP e configurações de rede para todos os dispositivos conectados.
+
+
+![Captura de tela de 2024-06-16 15-16-54](https://github.com/Mareanx/windows-server-/assets/104228036/fad5fc01-8186-4385-91da-491dd2b7506b)
+
+
+![Captura de tela de 2024-06-16 15-17-00](https://github.com/Mareanx/windows-server-/assets/104228036/8d2f7d06-435e-42da-ad8f-c3c1d6b89aa2)
+
+Para configurar o serviço DHCP, siga os passos abaixo após clicar com o botão direito do mouse em IPv4 e selecionar "New Scope":
+
+> Clique com o Botão Direito em IPv4: Na tela de configuração do DHCP, localize o IPv4, clique com o botão direito do mouse para abrir o menu de contexto.
+
+> Selecione "New Scope": No menu que aparece, selecione a opção "New Scope". Isso iniciará o assistente para criação de um novo escopo DHCP.
+
+Este procedimento permitirá definir os parâmetros essenciais para o escopo de endereços IP que o servidor DHCP distribuirá aos dispositivos na rede. Certifique-se de configurar corretamente as faixas de endereços IP, a máscara de sub-rede, o gateway padrão e outras opções necessárias para atender às necessidades específicas da sua rede.
+
+![Captura de tela de 2024-06-16 15-18-59](https://github.com/Mareanx/windows-server-/assets/104228036/0a2582f5-f6d5-4401-8e3a-80b06d0280a8)
+
+o criar um novo escopo DHCP, você terá a oportunidade de definir o nome e a descrição para facilitar a identificação e gerenciamento. Siga os passos abaixo para configurar essas informações:
+
+**Nome do Escopo:** No assistente de criação do novo escopo DHCP, será solicitado que você forneça um nome descritivo para o escopo. Escolha um nome significativo que identifique claramente a função ou o propósito do escopo na sua rede.
+
+**Descrição do Escopo:** Além do nome, você também poderá fornecer uma descrição opcional. A descrição pode incluir informações adicionais sobre o escopo, como sua finalidade específica, quais dispositivos devem receber os endereços IP dentro deste escopo, entre outros detalhes relevantes.
+
+![Captura de tela de 2024-06-16 15-19-23](https://github.com/Mareanx/windows-server-/assets/104228036/505aaf19-525c-4801-95d3-03ee1a0ae26d)
+
+![Captura de tela de 2024-06-16 15-20-21](https://github.com/Mareanx/windows-server-/assets/104228036/033cfb6c-6b3a-4a6a-a44c-584f9c089abe)
+
+Agora vamos configurar a faixa de endereços IP e a máscara de rede no servidor DHCP: 
+
+Nas minhas configurações, defini a faixa de endereços IP de 10 a 254. Em seguida, configurei a máscara de rede com tamanho /24, o que equivale à submáscara 255.255.255.0.
+
+![Captura de tela de 2024-06-16 15-24-18](https://github.com/Mareanx/windows-server-/assets/104228036/4f357240-d04d-4907-b152-858ac88fb21a)
+
+Nesta parte, você configura uma faixa de IPs que deseja excluir. Essa configuração é útil se precisar excluir uma faixa específica que esteja dentro da faixa definida anteriormente. No entanto, como não é o nosso caso, podemos avançar para a próxima configuração.
+
+![Captura de tela de 2024-06-16 15-27-38](https://github.com/Mareanx/windows-server-/assets/104228036/cbaba048-33cd-4db0-83b5-5314303cd68a)
+
+O tempo de locação de IP é um aspecto crucial do DHCP, determinando por quanto tempo um dispositivo pode utilizar o mesmo endereço IP atribuído antes de renovar a solicitação. Esta configuração é fundamental para evitar a escassez de endereços IP em ambientes com alta rotatividade de dispositivos, como shoppings e redes empresariais dinâmicas.
+
+##### **Importância do Tempo de Locação de IP**
+
+> **Gerenciamento de Endereços IP:** Ajuda a gerenciar eficientemente a disponibilidade de endereços IP na rede, evitando esgotamento prematuro.
+
+> **Prevenção de Problemas de Conexão:** Configurar um tempo adequado de locação de IP evita problemas como falhas na obtenção de endereço IP ("Não foi possível obter endereço IP").
+
+> **Ambientes Dinâmicos:** Em ambientes com muitos dispositivos móveis ou que frequentemente conectam e desconectam da rede, um tempo de locação mais curto pode ser preferível para liberar endereços IP rapidamente.
+
+No nosso caso, configurei o tempo de 1 dia para renovar os IPs das máquinas. Essa configuração é ajustada conforme as necessidades específicas do ambiente em que o servidor DHCP está operando, garantindo uma gestão eficiente dos endereços IP disponíveis.
+
+![Captura de tela de 2024-06-16 15-31-47](https://github.com/Mareanx/windows-server-/assets/104228036/20de6046-aeaf-4f0f-8304-6fe3750d9081)
+
+Agora é só prosseguir normalmente. 
+
+![Captura de tela de 2024-06-16 15-33-05](https://github.com/Mareanx/windows-server-/assets/104228036/1b4e7c36-162c-4f6e-9b58-b81330a75620)
+
+Nesta etapa, configuramos o gateway que as máquinas na rede receberão para direcionar o tráfego para fora da rede local. No meu caso, configurei o gateway para ser o próprio servidor DHCP.
+
+Esta configuração direciona todo o tráfego de rede das máquinas para o servidor DHCP como o gateway padrão. Isso pode ser útil em certos ambientes de rede, especialmente em configurações mais simples ou em redes menores onde o servidor DHCP também atua como roteador ou gateway para acessar outras redes ou a Internet.
+
+![Captura de tela de 2024-06-16 15-34-53](https://github.com/Mareanx/windows-server-/assets/104228036/5f52a467-7840-40b3-8d43-f4db63cf87dc)
+
+
+Nesta etapa, configuramos os servidores DNS que as máquinas na rede receberão para resolver nomes de domínio em endereços IP. No meu caso, configurei o servidor DNS principal como sendo o meu servidor e o servidor DNS secundário como 1.1.1.3.
+
+Esta configuração garante que as máquinas conectadas à rede possam resolver nomes de domínio para endereços IP de forma eficiente, facilitando a navegação na internet e a comunicação com outros sistemas na rede.
+
+
+![Captura de tela de 2024-06-16 15-38-21](https://github.com/Mareanx/windows-server-/assets/104228036/bcd8e120-a839-4966-831f-ebac8fe29703)
+
+Agora é só prosseguir
+
+![Captura de tela de 2024-06-16 15-39-43](https://github.com/Mareanx/windows-server-/assets/104228036/999688b9-9d4e-4b6e-b823-8bf750c16510)
+
+
+![Captura de tela de 2024-06-16 15-39-48](https://github.com/Mareanx/windows-server-/assets/104228036/c748afa6-23b5-4943-982d-62f13cea49e7)
+
+Agora podemos ver nossa configuração
+
+![Captura de tela de 2024-06-16 15-41-16](https://github.com/Mareanx/windows-server-/assets/104228036/e3653502-4a29-4fce-b80a-83462445b128)
+
+
+Agora vamos acessar nossa configuração onde encontraremos a pasta de Reservas. Ao clicar com o botão esquerdo do mouse, selecione "New Reservation". Isso nos permitirá criar IPs reservados para máquinas específicas.
+
+
+![Captura de tela de 2024-06-16 15-46-05](https://github.com/Mareanx/windows-server-/assets/104228036/8a7234de-6f04-4c45-b664-2b3c4ba007da)
+
+![Captura de tela de 2024-06-16 15-46-11](https://github.com/Mareanx/windows-server-/assets/104228036/65aca237-48cc-4cce-b9cc-cabd10ad7183)
+
+![Captura de tela de 2024-06-16 15-46-27](https://github.com/Mareanx/windows-server-/assets/104228036/5a29a1b0-ddb4-41fd-9919-4b279bd748fa)
+
+![Captura de tela de 2024-06-16 15-47-10](https://github.com/Mareanx/windows-server-/assets/104228036/dc8daf49-3137-4180-8ca7-fe79c6087a12)
+
+Clique com o botão direito do mouse em cima de IPV4 e selecione "Reconcile All Scopes", em seguida, clique em "Verify" para verificar se nossa configuração está correta. Como podemos ver, está tudo OK aqui.
+
+![Captura de tela de 2024-06-16 16-10-47](https://github.com/Mareanx/windows-server-/assets/104228036/687fd553-adcc-471d-b839-f2b8aeacd3cc)
+
+
+Clique com o botão esquerdo do mouse em cima de IPV4 e selecione "Properties". Ative a opção para atualizar as estatísticas e defina para atualizar a cada 8 horas.
+
+![Captura de tela de 2024-06-16 16-12-29](https://github.com/Mareanx/windows-server-/assets/104228036/0d3152c0-f512-4583-9aca-ef46157a66c4)
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/ea8aaeee-da71-4910-9d8d-20ea928c7bf1)
+
+Agora clique com o botão esquerdo do mouse em cima de IPV4 e selecione "Display Statistics" para visualizar as estatísticas do nosso DHCP.
+
+
+![Captura de tela de 2024-06-16 16-14-32](https://github.com/Mareanx/windows-server-/assets/104228036/e1365960-592f-49f2-b9aa-14668dec20b0)
+
+
+![Captura de tela de 2024-06-16 16-15-43](https://github.com/Mareanx/windows-server-/assets/104228036/8a0d46b4-b23f-4fbf-81ae-a216287fd183)
+
+
+
+
 
 
 
