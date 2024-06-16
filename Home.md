@@ -471,6 +471,12 @@ Para verificar se tudo está funcionando corretamente basta colocar o IP da sua 
 ![Captura de tela de 2024-06-16 08-50-35](https://github.com/Mareanx/windows-server-/assets/104228036/516bb258-f576-4693-b751-03e656beb940)
 
 
+***
+
+### Configurações
+
+
+
 
 
 
