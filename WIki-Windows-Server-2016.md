@@ -635,3 +635,51 @@ Relatórios detalhados ajudam os administradores a entender padrões de uso e to
 **Implementação em Ambientes Corporativos:**
 > O Gerenciamento de Quotas é especialmente útil em ambientes corporativos onde o controle de custos e o uso eficiente de recursos de TI são fundamentais.
 > É parte integrante das práticas de governança de dados e conformidade regulatória.
+
+![Captura de tela de 2024-06-16 13-28-31](https://github.com/Mareanx/windows-server-/assets/104228036/902e4d0f-1221-4bc5-a6eb-1d4687915393)
+
+### Quota Templates: Explicação e Utilização
+
+Os "Quota Templates" são modelos pré-definidos de quotas que simplificam e agilizam o processo de aplicação de limites de utilização de recursos em sistemas de arquivos. Este recurso é particularmente útil em ambientes de TI onde é necessário aplicar consistentemente políticas de gestão de armazenamento em diversos diretórios ou unidades de armazenamento.
+
+##### **Funcionalidades dos Quota Templates:**
+
+**Padronização de Políticas de Quotas:**
+
+> Os Quota Templates permitem definir configurações de quota com base em necessidades comuns ou padrões de uso observados na organização.
+Isso garante que todas as pastas ou diretórios configurados com um determinado template sigam as mesmas regras de limitação de espaço e de utilização.
+
+**Facilidade de Implementação:**
+
+> Ao utilizar templates, os administradores podem aplicar quotas consistentes de forma rápida e eficiente em múltiplos diretórios ou unidades de armazenamento.
+> Reduz a necessidade de configurar manualmente quotas individuais, economizando tempo e minimizando erros de configuração.
+
+**Configurações Personalizáveis:**
+
+> Embora baseados em modelos pré-definidos, os Quota Templates podem ser ajustados para atender às necessidades específicas de diferentes departamentos, grupos de usuários ou tipos de dados.
+> Permitem personalizar limites de armazenamento, tipos de alertas e outros parâmetros conforme exigências organizacionais.
+
+**Gestão Centralizada:**
+
+> A gestão dos templates geralmente é realizada por ferramentas administrativas que oferecem uma visão centralizada e controle sobre as políticas de quotas aplicadas na infraestrutura de armazenamento.
+> Facilita a monitorização contínua e a revisão das políticas de quotas para garantir conformidade e eficiência operacional.
+
+![Captura de tela de 2024-06-16 13-31-41](https://github.com/Mareanx/windows-server-/assets/104228036/4e0689aa-f954-436b-a5fb-00bcdd3aea98)
+
+##### Gerenciamento de Restrição de Arquivos e Regras de File Screens
+
+O "File Screens Management" e "File Screens" são recursos essenciais para administradores de sistemas que precisam impor políticas restritivas sobre os tipos de arquivos que podem ser armazenados em diretórios específicos. Esses recursos permitem configurar e aplicar regras detalhadas para controlar o conteúdo dos arquivos e proteger a integridade e segurança dos dados armazenados.
+
+**Funcionalidades do File Screens Management:**
+
+**Restrição de Tipos de Arquivos:**
+> Permite especificar quais tipos de arquivos são permitidos ou proibidos em diretórios específicos.
+> As regras podem ser configuradas para aceitar apenas tipos de arquivos específicos (por exemplo, documentos de texto, imagens) ou para bloquear tipos de arquivos potencialmente perigosos (como executáveis ​​ou scripts).
+
+**Definição de Exceções:**
+> Além de regras de inclusão, é possível configurar exceções para permitir determinados tipos de arquivos que seriam normalmente bloqueados.
+> Isso proporciona flexibilidade ao permitir o armazenamento de tipos de arquivos específicos que podem ser essenciais para operações comerciais, ao mesmo tempo em que mantém a segurança geral do sistema.
+
+**Configuração de Alertas e Notificações:**
+> Os administradores podem configurar alertas e notificações automáticas quando tentativas de violação das regras são detectadas.
+Isso ajuda na detecção precoce de atividades suspeitas ou não conformes, permitindo uma resposta rápida e mitigação de potenciais ameaças.
