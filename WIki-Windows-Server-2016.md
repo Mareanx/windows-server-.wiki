@@ -533,3 +533,6 @@ Agora iremos adicionar um novo web site para isso siga as instruções do vídeo
 
 [Gravação de tela de 16-06-2024 10:28:50.webm](https://github.com/Mareanx/windows-server-/assets/104228036/ebe0b3c0-d02f-4110-883d-e8019a421ed9)
 
+Pronto, com o novo web site adicionado, vamos criar um index.html para ser exibido em nosso site: 
+
+[Gravação de tela de 16-06-2024 10:36:47.webm](https://github.com/Mareanx/windows-server-/assets/104228036/43027086-1dfa-4fbe-9875-cdac1423923e)
