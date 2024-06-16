@@ -283,7 +283,7 @@ Minhas configurações ficaram da seguinte maneira:
 |  **DNS preferencial** | **127.0.0.1**  |
 |  **DNS alternativo** | **1.1.1.1**  |
 
-#### Considerações sobre as configurações de IP
+#### ⚠️ Considerações sobre as configurações de IP
 
 1. **Endereço IP (192.168.5.227):**
 
@@ -604,7 +604,7 @@ Se você seguir os passos do vídeo, o serviço será instalado corretamente. Ce
 
 [Gravação de tela de 16-06-2024 12:43:41.webm](https://github.com/Mareanx/windows-server-/assets/104228036/eac79219-93fd-42b0-949e-ff49dcd75648)
 
-### **Configuração**
+### 10.4 **Configuração**
 
 Para fazer as configurações necessárias vamos até Tools e em seguida clique em File Server Resource Manager aonde você terá a seguinte tela: 
 
@@ -614,7 +614,7 @@ Para fazer as configurações necessárias vamos até Tools e em seguida clique 
 
 É nessa tela que faremos todas as configurações necessárias. 
 
-#### Gerenciamento de Quotas no Sistema de Arquivos
+### 10.5 Gerenciamento de Quotas no Sistema de Arquivos
 
 O Gerenciamento de Quotas permite aos administradores de sistema definir limites de utilização de recursos para pastas específicas, controlando, por exemplo, a quantidade máxima de espaço que uma pasta pode conter. Esta funcionalidade é essencial para manter o controle sobre o uso de armazenamento e evitar que um único usuário ou aplicativo monopolize os recursos do sistema.
 
@@ -638,7 +638,7 @@ Relatórios detalhados ajudam os administradores a entender padrões de uso e to
 
 ![Captura de tela de 2024-06-16 13-28-31](https://github.com/Mareanx/windows-server-/assets/104228036/902e4d0f-1221-4bc5-a6eb-1d4687915393)
 
-### Quota Templates: Explicação e Utilização
+### 10.6 Quota Templates: Explicação e Utilização
 
 Os "Quota Templates" são modelos pré-definidos de quotas que simplificam e agilizam o processo de aplicação de limites de utilização de recursos em sistemas de arquivos. Este recurso é particularmente útil em ambientes de TI onde é necessário aplicar consistentemente políticas de gestão de armazenamento em diversos diretórios ou unidades de armazenamento.
 
@@ -666,7 +666,7 @@ Isso garante que todas as pastas ou diretórios configurados com um determinado 
 
 ![Captura de tela de 2024-06-16 13-31-41](https://github.com/Mareanx/windows-server-/assets/104228036/4e0689aa-f954-436b-a5fb-00bcdd3aea98)
 
-### Gerenciamento de Restrição de Arquivos e Regras de File Screens
+### 10.7 Gerenciamento de Restrição de Arquivos e Regras de File Screens
 
 O "File Screens Management" e "File Screens" são recursos essenciais para administradores de sistemas que precisam impor políticas restritivas sobre os tipos de arquivos que podem ser armazenados em diretórios específicos. Esses recursos permitem configurar e aplicar regras detalhadas para controlar o conteúdo dos arquivos e proteger a integridade e segurança dos dados armazenados.
 
@@ -688,7 +688,7 @@ Isso ajuda na detecção precoce de atividades suspeitas ou não conformes, perm
 
 ![Captura de tela de 2024-06-16 13-37-28](https://github.com/Mareanx/windows-server-/assets/104228036/b012086e-ab8d-4519-b963-d3c2eb57f2fb)
 
-### File Screens Templates: Simplificando o Controle de Arquivos
+### 10.8 File Screens Templates: Simplificando o Controle de Arquivos
 
 Os File Screens Templates são recursos essenciais para administradores de sistemas que precisam aplicar políticas consistentes de controle sobre os tipos de arquivos armazenados em diretórios específicos. Estes templates oferecem opções pré-configuradas que simplificam o processo de implementação de regras de File Screens. Caso necessário, também é possível criar configurações personalizadas para atender às necessidades específicas da organização.
 
@@ -710,7 +710,7 @@ Os File Screens Templates são recursos essenciais para administradores de siste
 ![Captura de tela de 2024-06-16 13-47-29](https://github.com/Mareanx/windows-server-/assets/104228036/a3a24542-103b-48f9-90c5-8be878edf17f)
 
 
-### **Reports Storage Management**
+### 10.9 **Reports Storage Management**
 
 Agora, no Reports Storage Management, configuramos os relatórios que o servidor irá gerar sobre as atividades registradas, o que é crucial para auditoria em caso de problemas.
 
@@ -730,7 +730,7 @@ Agora, no Reports Storage Management, configuramos os relatórios que o servidor
 
 ![Captura de tela de 2024-06-16 13-59-55](https://github.com/Mareanx/windows-server-/assets/104228036/6f9c966d-0a6c-402f-a612-b2191b83d4b4)
 
-### Monitoramento em Tempo Real com File Management Tasks
+### 10.10 Monitoramento em Tempo Real com File Management Tasks
 ![Captura de tela de 2024-06-16 13-59-55](https://github.com/Mareanx/windows-server-/assets/104228036/6f9c966d-0a6c-402f-a612-b2191b83d4b4)
 
 
@@ -752,7 +752,7 @@ Como não tem ninguém usando está vazio.
 
 ![Captura de tela de 2024-06-16 13-58-47](https://github.com/Mareanx/windows-server-/assets/104228036/93080f12-e81a-4763-8e67-0bfc4c71d712)
 
-### Criando uma Pasta Compartilhada no File and Storage Service
+### 10.11 Criando uma Pasta Compartilhada no File and Storage Service
 
 Agora, vamos retornar ao gerenciador do servidor e acessar File and Storage Service > Shares para criar nossa pasta compartilhada. Se já houver algumas pastas compartilhadas no seu servidor, elas serão exibidas aqui. No entanto, se estiver começando do zero, esta área estará vazia.
 
@@ -798,7 +798,7 @@ Se desejar coloque uma descrição na pasta.
 
 ![Captura de tela de 2024-06-16 14-14-18](https://github.com/Mareanx/windows-server-/assets/104228036/86a19d08-f19d-4135-8236-be5785d0e0cd)
 
-### **Configurando Opções Avançadas do Compartilhamento**
+### 10.12 **Configurando Opções Avançadas do Compartilhamento**
 
 Nesta etapa, vamos configurar as opções avançadas para o compartilhamento SMB - Advanced:
 
