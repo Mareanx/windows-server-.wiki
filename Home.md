@@ -456,6 +456,13 @@ Depois de Salvar o arquivo clique em **"Install"**
 
 ![Captura de tela de 2024-06-16 08-04-43](https://github.com/Mareanx/windows-server-/assets/104228036/eb64d32e-db42-4565-aa7b-e296cfcbe7e5)
 
+Após a instalação ser concluída basta apertar em **Close**
+
+![Captura de tela de 2024-06-16 08-07-12](https://github.com/Mareanx/windows-server-/assets/104228036/69740a7a-4633-493d-9f8f-145f56669406)
+
+![Captura de tela de 2024-06-16 08-09-05](https://github.com/Mareanx/windows-server-/assets/104228036/3ba3239f-ec1c-41b2-9cc1-8e1a8d7bfc8d)
+
+![Captura de tela de 2024-06-16 08-11-19](https://github.com/Mareanx/windows-server-/assets/104228036/bc0b23b1-7485-452b-a04f-0becebad1417)
 
 
 
