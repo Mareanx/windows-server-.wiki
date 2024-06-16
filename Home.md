@@ -332,7 +332,7 @@ Ao configurar e manter um servidor Windows, é essencial adotar práticas de seg
 
 O Internet Information Services (IIS) e o File Transfer Protocol (FTP) são componentes essenciais em ambientes de servidor Windows, oferecendo funcionalidades críticas para hospedagem web e transferência de arquivos. Aqui estão detalhes importantes sobre esses serviços:
 
-### **Internet Information Services (IIS)**
+### 9.1 **Internet Information Services (IIS)**
 O IIS é um servidor web da Microsoft que permite hospedar e gerenciar sites, aplicativos web e serviços. Ele oferece suporte a diversos protocolos, como HTTP, HTTPS, FTP, SMTP e NNTP, tornando-o versátil para diferentes necessidades de hospedagem e desenvolvimento web.
 
 **Funcionalidades Principais:**
@@ -345,7 +345,7 @@ O IIS é um servidor web da Microsoft que permite hospedar e gerenciar sites, ap
 
 * Monitoramento e Diagnóstico: Inclui ferramentas para monitorar o desempenho do servidor, diagnosticar problemas e otimizar a operação de sites e aplicativos hospedados.
 
-### File Transfer Protocol (FTP)
+### 9.2 **File Transfer Protocol (FTP)**
 
 O FTP é um protocolo padrão para transferência de arquivos entre sistemas conectados em rede, permitindo o acesso e a manipulação de arquivos de forma eficiente e segura. No contexto de servidores Windows, o FTP é frequentemente integrado ao IIS para facilitar a administração de conteúdo e a colaboração de arquivos.
 
@@ -362,7 +362,7 @@ O FTP é um protocolo padrão para transferência de arquivos entre sistemas con
 
 ***
 
-### Instalando
+### 9.3 Instalando
 
 Vá até o **Dashboard**
 
@@ -440,7 +440,7 @@ Escolha o local onde deseja salvar o arquivo de relatório gerado. Recomenda-se 
 
 ![Captura de tela de 2024-06-16 07-59-15](https://github.com/Mareanx/windows-server-/assets/104228036/03e9552c-cdde-4990-999d-c3689a73cd9e)
 
-### **Benefícios da Exportação de Configurações:**
+### 9.4 **Benefícios da Exportação de Configurações:**
 
 * **Auditoria de Conformidade:** Fornece um registro detalhado de todos os componentes e configurações instalados, facilitando auditorias de conformidade e garantindo a transparência das operações.
 
@@ -473,7 +473,7 @@ Para verificar se tudo está funcionando corretamente basta colocar o IP da sua 
 
 ***
 
-### Configurações
+### 9.5 Configurações
 
 
 
