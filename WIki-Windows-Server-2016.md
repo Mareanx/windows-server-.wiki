@@ -536,3 +536,13 @@ Agora iremos adicionar um novo web site para isso siga as instruções do vídeo
 Pronto, com o novo web site adicionado, vamos criar um index.html para ser exibido em nosso site: 
 
 [Gravação de tela de 16-06-2024 10:36:47.webm](https://github.com/Mareanx/windows-server-/assets/104228036/43027086-1dfa-4fbe-9875-cdac1423923e)
+
+Agora iremos liberar nossa porta 8080 para que outras máquinas possam acessar nosso web site: 
+
+ 
+[Gravação de tela de 16-06-2024 10:46:41.webm](https://github.com/Mareanx/windows-server-/assets/104228036/9209fe6b-da1a-465c-8f00-46680122cee8)
+
+Tudo Ok
+
+![Captura de tela de 2024-06-16 10-50-37](https://github.com/Mareanx/windows-server-/assets/104228036/2e177e8b-a104-40c1-a5bf-f3d809e83862)
+
