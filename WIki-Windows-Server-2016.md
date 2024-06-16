@@ -528,3 +528,8 @@ Isso pode ser muito útil para diversos propósitos e benefícios:
 > Escalabilidade e Desempenho: ASP.NET é conhecido por sua escalabilidade e desempenho. Ele oferece recursos avançados para otimização de desempenho, gerenciamento de estado, cache, e muito mais, o que é essencial para aplicações web que recebem alto tráfego.
 
 > Segurança Avançada: ASP.NET inclui recursos robustos de segurança, como autenticação integrada do Windows, suporte para SSL/TLS, proteção contra ataques CSRF (Cross-Site Request Forgery) e XSS (Cross-Site Scripting), entre outros.
+
+Agora iremos adicionar um novo web site para isso siga as instruções do vídeo abaixo:
+
+[Gravação de tela de 16-06-2024 10:28:50.webm](https://github.com/Mareanx/windows-server-/assets/104228036/ebe0b3c0-d02f-4110-883d-e8019a421ed9)
+
