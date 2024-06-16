@@ -505,3 +505,26 @@ Indo até **Default Web Site** e indo até **Default Document** é possível vis
 Aqui está a localização da pasta onde os arquivos do site entregue pelo servidor são armazenados: C:\inetpub\wwwroot.
 
 [localizaçãodapastaroot.webm](https://github.com/Mareanx/windows-server-/assets/104228036/f69e92e9-f13c-4b6d-8eb6-ecffb04f2b0e)
+
+Agora vamos voltar até **Default Web Sites** e ir até **Authentication**
+
+![Captura de tela de 2024-06-16 10-13-27](https://github.com/Mareanx/windows-server-/assets/104228036/4303e944-8ba8-49ed-9137-44fe8f9bded6)
+
+![Captura de tela de 2024-06-16 10-13-37](https://github.com/Mareanx/windows-server-/assets/104228036/4fb637ac-9698-47cb-ae1d-ef089200bd67)
+
+É possível habilitar ou editar a opção ASP.NET no servidor IIS (Internet Information Services).
+
+
+![Captura de tela de 2024-06-16 10-15-12](https://github.com/Mareanx/windows-server-/assets/104228036/c8ce1e26-bc50-46b7-b97b-b744761b0cb6)
+
+Isso pode ser muito útil para diversos propósitos e benefícios:
+
+> Executar Aplicações Web Dinâmicas: ASP.NET é uma estrutura poderosa para desenvolvimento de aplicações web dinâmicas e robustas. Habilitando ASP.NET, você pode hospedar e executar aplicações web que utilizam tecnologias como Web Forms, MVC (Model-View-Controller), Web API, entre outras.
+
+> Suporte a Linguagens de Programação: ASP.NET suporta várias linguagens de programação, incluindo C#, Visual Basic.NET, F#, etc. Isso oferece flexibilidade para desenvolvedores escolherem a linguagem mais adequada às suas necessidades.
+
+> Integração com o Ambiente Microsoft: Como parte do ecossistema Microsoft, ASP.NET se integra bem com outras tecnologias da Microsoft, como SQL Server, Azure, Active Directory, entre outras.
+
+> Escalabilidade e Desempenho: ASP.NET é conhecido por sua escalabilidade e desempenho. Ele oferece recursos avançados para otimização de desempenho, gerenciamento de estado, cache, e muito mais, o que é essencial para aplicações web que recebem alto tráfego.
+
+> Segurança Avançada: ASP.NET inclui recursos robustos de segurança, como autenticação integrada do Windows, suporte para SSL/TLS, proteção contra ataques CSRF (Cross-Site Request Forgery) e XSS (Cross-Site Scripting), entre outros.
