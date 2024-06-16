@@ -75,7 +75,7 @@ Agora basta clicar em "acrescentar" e selecionar a ISO a partir do local ela foi
 
 ![Captura de tela de 2024-06-13 16-59-50](https://github.com/Mareanx/windows-server-/assets/104228036/97369355-68ad-4ab4-a8da-c7be15bb550d)
 
- >  ⚠️ **Importante!!: caso a ISO não seja reconhecida inicialmente será necessário renomear o nome do arquivo deixando o .ISO minúsculo, assim como está representado na imagem**
+ >  ⚠️ **Importante!!:se você estiver usando Linux e a ISO não seja reconhecida inicialmente será necessário renomear o nome do arquivo deixando o .ISO minúsculo, assim como está representado na imagem**
 
 ***
 
@@ -323,3 +323,36 @@ Ao configurar e manter um servidor Windows, é essencial adotar práticas de seg
 > Manter seu servidor Windows atualizado é fundamental para corrigir vulnerabilidades de segurança, melhorar o desempenho e garantir a compatibilidade com novos softwares e serviços. Configurar atualizações automáticas ou realizar verificações regulares por novas atualizações são práticas recomendadas para mitigar riscos de segurança.
 
 
+***
+
+## Serviços IIS e FTP em Servidores Windows
+
+
+O Internet Information Services (IIS) e o File Transfer Protocol (FTP) são componentes essenciais em ambientes de servidor Windows, oferecendo funcionalidades críticas para hospedagem web e transferência de arquivos. Aqui estão detalhes importantes sobre esses serviços:
+
+1. **Internet Information Services (IIS)**
+O IIS é um servidor web da Microsoft que permite hospedar e gerenciar sites, aplicativos web e serviços. Ele oferece suporte a diversos protocolos, como HTTP, HTTPS, FTP, SMTP e NNTP, tornando-o versátil para diferentes necessidades de hospedagem e desenvolvimento web.
+
+**Funcionalidades Principais:**
+
+* Hospedagem de Sites e Aplicativos: Permite publicar e gerenciar sites e aplicativos web através de uma interface intuitiva e robusta.
+
+* Suporte a Diferentes Protocolos: Além do HTTP/HTTPS, o IIS suporta FTP para transferência de arquivos, SMTP para envio de emails e outros protocolos conforme configurado.
+
+* Configuração de Segurança Avançada: Oferece recursos avançados de segurança, incluindo autenticação integrada do Windows, certificados SSL/TLS e controle granular de acesso por meio de ACLs (Listas de Controle de Acesso).
+
+* Monitoramento e Diagnóstico: Inclui ferramentas para monitorar o desempenho do servidor, diagnosticar problemas e otimizar a operação de sites e aplicativos hospedados.
+
+2. File Transfer Protocol (FTP)
+
+O FTP é um protocolo padrão para transferência de arquivos entre sistemas conectados em rede, permitindo o acesso e a manipulação de arquivos de forma eficiente e segura. No contexto de servidores Windows, o FTP é frequentemente integrado ao IIS para facilitar a administração de conteúdo e a colaboração de arquivos.
+
+**Funcionalidades Principais:**
+
+* Transferência de Arquivos: Permite enviar e receber arquivos de e para o servidor de forma rápida e eficiente.
+
+* Gerenciamento de Diretórios: Facilita a organização e o gerenciamento de diretórios e arquivos no servidor através de operações como upload, download, renomeação e exclusão de arquivos.
+
+* Segurança de Transferência: Oferece opções de segurança, como autenticação de usuário e transferência criptografada (FTP seguro - FTPS), para proteger dados sensíveis durante a transmissão.
+
+* Integração com o IIS: Pode ser configurado como um serviço adicional no IIS para fornecer funcionalidades de FTP junto com hospedagem web e outros serviços.
