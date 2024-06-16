@@ -475,9 +475,33 @@ Para verificar se tudo está funcionando corretamente basta colocar o IP da sua 
 
 ### 9.5 Configurações
 
+Para acessar as configurações vá até **"Tools"** 
+
+![Captura de tela de 2024-06-16 09-45-56](https://github.com/Mareanx/windows-server-/assets/104228036/d6f4129f-75f9-4071-b54b-f337ae747c13)
+
+Depois procure pelo serviço IIS 
+
+![Captura de tela de 2024-06-16 09-47-02](https://github.com/Mareanx/windows-server-/assets/104228036/9eba3122-2d95-4e6e-b901-26aabf4fc8fe)
+
+Após clicar no serviço em questão irá abrir a seguinte tela:
+
+![Captura de tela de 2024-06-16 09-48-04](https://github.com/Mareanx/windows-server-/assets/104228036/731cb200-8c39-4fb1-838b-d2970e26f687)
+
+Na barra lateral terá **start page** e o nome do nosso servidor, clique no nome do servidor e com isso irá aparecer as configurações que podemos fazer em nossa função IIS
+
+![Captura de tela de 2024-06-16 09-49-44](https://github.com/Mareanx/windows-server-/assets/104228036/509c395a-2c89-4c90-88fa-3a84a3be9c83)
+
+Vá até o nome do servidor e clique no botão esquerdo do mouse para aparecer opções como Add Website e Add FTP site
+
+![Captura de tela de 2024-06-16 09-55-49](https://github.com/Mareanx/windows-server-/assets/104228036/b2da3701-da3b-44a1-ac0f-f988a0e9bc80)
+
+Indo até **Default Web Site** e indo até **Default Document** é possível visualizar os padrões do site
+
+![Captura de tela de 2024-06-16 09-56-10](https://github.com/Mareanx/windows-server-/assets/104228036/cb7cbb7c-6137-4bc9-bf95-69edcf8e5894)
 
 
+![Captura de tela de 2024-06-16 09-56-34](https://github.com/Mareanx/windows-server-/assets/104228036/dd35e35a-7ebd-42e2-bd6c-bb1edeb24f19)
 
+Aqui está a localização da pasta onde os arquivos do site entregue pelo servidor são armazenados: C:\inetpub\wwwroot.
 
-
-
+[localizaçãodapastaroot.webm](https://github.com/Mareanx/windows-server-/assets/104228036/f69e92e9-f13c-4b6d-8eb6-ecffb04f2b0e)
