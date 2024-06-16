@@ -813,3 +813,94 @@ Certifique-se de que todas essas opções estejam ativadas de acordo com os requ
 
 ![Captura de tela de 2024-06-16 14-17-07](https://github.com/Mareanx/windows-server-/assets/104228036/d70e4d63-e5f7-4019-989d-2955bec00b96)
 
+Para personalizar as permissões de usuário no compartilhamento SMB - Advanced, siga estes passos:
+
+**Clicando em Customize Permissions:** Na tela de configuração do compartilhamento, localize a opção "Customize Permissions" e clique nela.
+Este passo permitirá que você defina permissões específicas para diferentes usuários ou grupos que acessarão o compartilhamento de pasta. A personalização das permissões é crucial para garantir que apenas os usuários autorizados tenham acesso aos recursos necessários, promovendo assim a segurança e a conformidade com as políticas de acesso da sua organização.
+
+Ao clicar em "Customize Permissions", você poderá configurar as permissões de leitura, gravação, execução, entre outras, de acordo com as necessidades operacionais e de segurança da sua rede.
+
+![Captura de tela de 2024-06-16 14-20-00](https://github.com/Mareanx/windows-server-/assets/104228036/104b43ec-b0c3-4792-92b7-4bb6eed0ac39)
+
+Para remover todas as permissões herdadas na janela de personalização de permissões:
+
+Clique em Disable Inheritance: Primeiro, clique em "Disable Inheritance". Isso interromperá a herança de permissões de diretórios pai para o diretório atual.
+
+Clique em Remove all inherited permissions from this object: Em seguida, clique em "Remove all inherited permissions from this object". Isso removerá todas as permissões que foram herdadas do diretório pai ou de qualquer outra fonte.
+
+Esse procedimento é útil quando você deseja começar com um conjunto limpo de permissões e configurá-las especificamente para o compartilhamento de pasta atual, sem herdar quaisquer configurações de permissão de outros locais no sistema de arquivos.
+
+Certifique-se de revisar cuidadosamente as novas permissões que serão configuradas após remover as herdadas, garantindo que apenas os usuários e grupos necessários tenham acesso adequado aos recursos compartilhados.
+
+![Captura de tela de 2024-06-16 14-20-10](https://github.com/Mareanx/windows-server-/assets/104228036/97a22df6-10bb-4c9b-a964-16dc8f163c11)
+
+![Captura de tela de 2024-06-16 14-20-20](https://github.com/Mareanx/windows-server-/assets/104228036/8c1c4bdb-3dd4-46b7-82e3-db253ec8d76d)
+
+
+![Captura de tela de 2024-06-16 14-22-49](https://github.com/Mareanx/windows-server-/assets/104228036/96a10d62-b2b3-4d9e-bf25-384955cc1995)
+
+Depois de selecionar a segunda opção: 
+
+![Captura de tela de 2024-06-16 14-25-25](https://github.com/Mareanx/windows-server-/assets/104228036/e2c8d48f-8e22-4e19-b8c2-642d97fb64da)
+
+Após remover as permissões herdadas, siga os próximos passos para adicionar novas permissões:
+
+Clique em "Add": Na janela de personalização de permissões, clique no botão "Add".
+
+**Selecionar um Principal:** Em seguida, clique em "Select a principal". Isso abrirá uma nova janela onde você poderá selecionar os usuários ou grupos aos quais deseja conceder permissões.
+
+**Escolha "Advanced":** Na nova janela, escolha a opção "Advanced". Isso permitirá configurar permissões detalhadas para os usuários ou grupos selecionados.
+
+Esse processo de adicionar novos principais e configurar permissões avançadas é fundamental para garantir que apenas os usuários autorizados tenham acesso ao compartilhamento de pasta e que as permissões sejam configuradas de acordo com as políticas de segurança da sua organização.
+
+![Captura de tela de 2024-06-16 14-28-40](https://github.com/Mareanx/windows-server-/assets/104228036/c8fa741a-7416-4aeb-8e0b-719d328e1d06)
+
+Para selecionar o tipo de usuário na janela "Advanced", siga os passos abaixo após clicar em "Find Now":
+
+**Clique em "Find Now":** Após abrir a janela "Advanced", clique no botão "Find Now". Isso irá listar todos os usuários e grupos disponíveis no diretório ativo ou no sistema local, dependendo das configurações do seu ambiente.
+
+**Selecionar o Tipo de Usuário:** Após clicar em "Find Now", você verá uma lista de usuários e grupos disponíveis. Você pode selecionar o tipo de usuário desejado (por exemplo, usuários locais, grupos do domínio, etc.) dependendo das necessidades de concessão de permissões.
+
+**Escolha de Usuários ou Grupos:** Selecione os usuários ou grupos específicos aos quais deseja conceder permissões. Você pode clicar em cada entrada para visualizar detalhes adicionais e escolher os principais apropriados para configurar as permissões.
+
+
+
+![Captura de tela de 2024-06-16 14-30-38](https://github.com/Mareanx/windows-server-/assets/104228036/209cc0ed-5aa0-48f3-926c-07fd562ece50)
+
+![Captura de tela de 2024-06-16 14-31-32](https://github.com/Mareanx/windows-server-/assets/104228036/d1dc1621-02b0-44c1-a80b-8ddc6e7f7a0b)
+
+Após selecionar todas as opções clique em OK
+
+![Captura de tela de 2024-06-16 14-35-42](https://github.com/Mareanx/windows-server-/assets/104228036/d7c6b4cb-27ac-49b0-a6d8-cbc21ee7a62b)
+
+
+![Captura de tela de 2024-06-16 14-36-37](https://github.com/Mareanx/windows-server-/assets/104228036/d72e5ec0-0f1f-4908-ae1d-4f5567619c81)
+
+Agora é em OK novamente e ir prosseguindo em Next. 
+
+![Captura de tela de 2024-06-16 14-37-47](https://github.com/Mareanx/windows-server-/assets/104228036/c6aab6c9-311f-49b3-b927-54635423aad3)
+
+Na tela Quota é possível usar template e definir uma quantidade padrão de volume de arquivos que podem ser compartilhados 
+
+![Captura de tela de 2024-06-16 14-38-08](https://github.com/Mareanx/windows-server-/assets/104228036/d228bd13-ee74-4e1a-b6a7-01c33ffcd597)
+
+Prossiga
+
+![Captura de tela de 2024-06-16 14-40-15](https://github.com/Mareanx/windows-server-/assets/104228036/28d7c7f2-1f65-4226-a96d-73fd994ab0ba)
+
+![Captura de tela de 2024-06-16 14-40-24](https://github.com/Mareanx/windows-server-/assets/104228036/f736355f-9fa5-4806-9a96-d939d93e16eb)
+
+Prontinho!!!
+
+![Captura de tela de 2024-06-16 14-40-37](https://github.com/Mareanx/windows-server-/assets/104228036/38bbdef9-6be3-4cf3-8034-5ab80ad510d0)
+
+Agora podemos ver a pasta sendo compartilhada. 
+
+![Captura de tela de 2024-06-16 14-43-57](https://github.com/Mareanx/windows-server-/assets/104228036/1134703d-d4ac-4f3e-a440-051cfb198e9a)
+
+
+
+
+
+
+
