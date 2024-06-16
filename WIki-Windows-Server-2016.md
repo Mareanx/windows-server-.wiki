@@ -1314,6 +1314,9 @@ Atualize  a página web **127.0.0.1/printers/** e você verá nossa nova impress
 
 ![Captura de tela de 2024-06-16 19-51-32](https://github.com/Mareanx/windows-server-/assets/104228036/c0b9c9c3-9c7a-466a-8d5f-45f1c99593f7)
 
+## 13. Active Directory (AD DC) & Acesso do Cliente
+
+
 
 
 
