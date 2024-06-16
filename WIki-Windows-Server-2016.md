@@ -574,7 +574,7 @@ Pra finalizar vamos em **IP adress and Domain Restrictions**, lá podemos adicio
 
 ## 10. Implementação e Funcionalidades do Samba no Servidor Windows Server
 
-### **Sobre**
+### **10.1 Sobre**
 
 O Samba é uma implementação de software livre do protocolo SMB/CIFS, projetada principalmente para sistemas operacionais Unix-like, como Linux. Este serviço é fundamental para facilitar a interoperabilidade entre sistemas Linux/Unix e plataformas Windows, permitindo o compartilhamento eficiente de arquivos e recursos de rede em ambientes mistos.
 
