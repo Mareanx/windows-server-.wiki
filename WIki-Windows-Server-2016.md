@@ -1073,6 +1073,26 @@ Agora clique com o botão esquerdo do mouse em cima de IPV4 e selecione "Display
 ![Captura de tela de 2024-06-16 16-15-43](https://github.com/Mareanx/windows-server-/assets/104228036/8a0d46b4-b23f-4fbf-81ae-a216287fd183)
 
 
+***
+
+## 12. Servidor de Impressão
+Um servidor de impressão é um dispositivo ou software que gerencia impressoras e processos de impressão em uma rede de computadores. Ele desempenha um papel crucial ao facilitar o compartilhamento de impressoras entre vários usuários, oferecendo uma maneira centralizada de controlar e monitorar tarefas de impressão. Além disso, um servidor de impressão pode fornecer recursos adicionais, como filas de impressão para gerenciar múltiplos trabalhos de impressão, controle de acesso para proteger documentos confidenciais e suporte a diferentes tipos de impressoras e protocolos de rede.
+
+**Funções Principais de um Servidor de Impressão:**
+> **Compartilhamento de Impressoras: **Permite que várias máquinas na rede acessem uma ou mais impressoras compartilhadas, reduzindo a necessidade de comprar e manter várias impressoras individuais.
+
+> **Gerenciamento Centralizado:** Facilita o gerenciamento de todas as impressoras conectadas à rede a partir de um local central, o que inclui monitoramento de status, configuração de parâmetros e atualizações de firmware.
+
+> **Fila de Impressão:** Organiza os trabalhos de impressão em uma fila, priorizando e distribuindo-os para as impressoras conforme necessário, garantindo um fluxo eficiente de trabalho.
+
+> **Segurança de Impressão:** Implementa medidas de segurança, como autenticação de usuário e criptografia de dados, para proteger documentos sensíveis durante o processo de impressão.
+
+> **Monitoramento e Relatórios:** Fornece ferramentas para monitorar o uso da impressora, gerar relatórios de atividades e diagnosticar problemas, melhorando a eficiência operacional e reduzindo custos.
+
+Um servidor de impressão é essencial em ambientes corporativos e educacionais onde várias pessoas precisam acessar recursos de impressão de forma simultânea e segura. Ele simplifica a gestão de recursos de impressão, promovendo um ambiente de trabalho mais eficiente e produtivo.
+
+
+
 
 
 
