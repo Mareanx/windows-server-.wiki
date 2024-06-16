@@ -899,6 +899,47 @@ Agora podemos ver a pasta sendo compartilhada.
 ![Captura de tela de 2024-06-16 14-43-57](https://github.com/Mareanx/windows-server-/assets/104228036/1134703d-d4ac-4f3e-a440-051cfb198e9a)
 
 
+***
+
+
+## Visão Geral do Protocolo DHCP
+
+Dynamic Host Configuration Protocol (DHCP) é um protocolo fundamental em redes de computadores que facilita a automação da configuração de endereços IP e outros parâmetros de rede para dispositivos conectados. Aqui estão os principais aspectos e funcionalidades do DHCP:
+
+**Funcionamento Básico:**
+> Atribuição Dinâmica de Endereços IP: DHCP permite que dispositivos obtenham automaticamente um endereço IP válido ao se conectar à rede, evitando conflitos e simplificando a gestão de endereços.
+
+> Configuração de Parâmetros de Rede: Além do endereço IP, o DHCP fornece máscara de sub-rede, gateway padrão, servidores DNS e outros parâmetros de rede essenciais.
+
+> Redução de Sobrecarga Administrativa: Automatizando a atribuição de endereços IP e configuração de rede, DHCP reduz a carga administrativa, especialmente em redes grandes ou com alta rotatividade de dispositivos.
+
+**Componentes Principais:**
+> DHCP Server (Servidor DHCP): Gerencia e distribui configurações de rede para dispositivos clientes que solicitam conexão à rede.
+
+> DHCP Client (Cliente DHCP): Dispositivos que solicitam configurações de rede do servidor DHCP para se conectar à rede.
+
+> DHCP Relay (Relay DHCP): Encaminha solicitações DHCP de clientes para servidores DHCP remotos quando não há servidor DHCP local.
+
+**Processo de Alocação de Endereços IP:**
+> Discovery (Descoberta): Cliente DHCP envia pacotes para localizar servidores DHCP disponíveis na rede.
+
+> Offer (Oferta): Servidor DHCP responde com uma oferta de configuração, incluindo um endereço IP disponível e parâmetros de rede.
+
+> Request (Requisição): Cliente DHCP formaliza a solicitação da oferta de configuração recebida do servidor DHCP.
+
+> Acknowledgement (Reconhecimento): Servidor DHCP concede o endereço IP e confirma a configuração solicitada pelo cliente.
+
+**Benefícios do DHCP:**
+> Eficiência e Escalabilidade: Automatiza a gestão de endereços IP em redes complexas, reduzindo erros e melhorando a eficiência operacional.
+
+> Flexibilidade: Permite reconfigurações dinâmicas e movimento de dispositivos dentro da rede sem intervenção manual.
+
+> Prevenção de Conflitos: Evita conflitos de endereços IP ao garantir que cada dispositivo receba um endereço único.
+
+O DHCP é essencial para a operação eficiente de redes modernas, proporcionando uma gestão simplificada de configurações de rede e melhorando a experiência do usuário ao automatizar processos de configuração de rede.
+
+
+
 
 
 
