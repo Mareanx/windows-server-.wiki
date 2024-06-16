@@ -938,6 +938,14 @@ Dynamic Host Configuration Protocol (DHCP) é um protocolo fundamental em redes 
 
 O DHCP é essencial para a operação eficiente de redes modernas, proporcionando uma gestão simplificada de configurações de rede e melhorando a experiência do usuário ao automatizar processos de configuração de rede.
 
+### Instalando 
+
+Ao instalar o servidor DHCP, é crucial não fechar imediatamente após a conclusão da instalação, pois há uma configuração adicional importante a ser realizada:
+
+[Gravação de tela de 16-06-2024 15:10:56.webm](https://github.com/Mareanx/windows-server-/assets/104228036/5306c253-8b13-4e83-8ec6-6c4fbc4f8277)
+
+![Captura de tela de 2024-06-16 15-13-10](https://github.com/Mareanx/windows-server-/assets/104228036/80a6aa76-cdfd-4c21-b4f6-1dbf37c2316c)
+
 
 
 
