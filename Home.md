@@ -276,26 +276,26 @@ Para um servidor, algumas considerações específicas devem ser feitas em rela�
 
 Minhas configurações ficaram da seguinte maneira: 
 
-|   endereço ip |  192.168.1.100  |
+|   endereço ip |  192.168.5.227 |
 | ------------ | ------------ |
 |  **máscara de sub-rede** | **255.255.255.0**  |
-|  **gateway padrão** | **192.168.1.1**  |
+|  **gateway padrão** | **192.168.5.1**  |
 |  **DNS preferencial** | **127.0.0.1**  |
 |  **DNS alternativo** | **1.1.1.1**  |
 
 #### Considerações sobre as configurações de IP
 
-1. **Endereço IP (192.168.1.100):**
+1. **Endereço IP (192.168.5.227):**
 
-* Para um servidor, é importante atribuir um endereço IP estático que não mude frequentemente, para garantir que outros dispositivos na rede possam se conectar a ele de forma consistente. O endereço IP escolhido (192.168.1.100) é adequado, desde que seja configurado como estático no servidor e não seja usado por outros dispositivos.
+* Para um servidor, é importante atribuir um endereço IP estático que não mude frequentemente, para garantir que outros dispositivos na rede possam se conectar a ele de forma consistente. O endereço IP escolhido (192.168.5.227) é adequado, desde que seja configurado como estático no servidor e não seja usado por outros dispositivos.
 
 2. **Máscara de Sub-rede (255.255.255.0):**
 
 * A máscara de sub-rede 255.255.255.0 é comum em redes locais e permite que o servidor se comunique com outros dispositivos na mesma rede local (192.168.1.x). Certifique-se de que todos os dispositivos na mesma rede tenham a mesma máscara de sub-rede para uma comunicação adequada.
 
-3. **Gateway Padrão (192.168.1.1):**
+3. **Gateway Padrão (192.168.5.1):**
 
-* O gateway padrão (192.168.1.1) deve ser configurado corretamente para que o servidor possa acessar redes externas, como a Internet, se necessário. Certifique-se de que o roteador ou dispositivo associado a esse endereço esteja configurado corretamente para rotear o tráfego do servidor para fora da rede local, se necessário.
+* O gateway padrão (192.168.5.1) deve ser configurado corretamente para que o servidor possa acessar redes externas, como a Internet, se necessário. Certifique-se de que o roteador ou dispositivo associado a esse endereço esteja configurado corretamente para rotear o tráfego do servidor para fora da rede local, se necessário.
 
 4. **DNS Preferencial (127.0.0.1):**
 
@@ -305,9 +305,11 @@ Minhas configurações ficaram da seguinte maneira:
 
 * Usar o DNS alternativo (1.1.1.1) da Cloudflare pode ser uma escolha válida como backup para o DNS local. Isso garante que, se o servidor não puder resolver um nome de domínio usando seu próprio serviço de DNS local, ele tentará usar o DNS público da Cloudflare para obter essa resolução.
 
-![Captura de tela de 2024-06-15 19-40-30](https://github.com/Mareanx/windows-server-/assets/104228036/ee3e7476-5b4d-4f13-a25a-c6030da3644c)
 
 Com todas as configurações feitas, clique em "Ok"
+
+![Captura de tela de 2024-06-16 08-33-53](https://github.com/Mareanx/windows-server-/assets/104228036/caeff9db-da95-49e1-aa76-6c2c8a8dbf27)
+
 
 #### ⚠️ Considerações de Segurança para Servidores Windows
 Ao configurar e manter um servidor Windows, é essencial adotar práticas de segurança rigorosas para proteger dados sensíveis, garantir a estabilidade operacional e prevenir ataques cibernéticos. Aqui estão algumas considerações fundamentais:
@@ -463,6 +465,13 @@ Após a instalação ser concluída basta apertar em **Close**
 ![Captura de tela de 2024-06-16 08-09-05](https://github.com/Mareanx/windows-server-/assets/104228036/3ba3239f-ec1c-41b2-9cc1-8e1a8d7bfc8d)
 
 ![Captura de tela de 2024-06-16 08-11-19](https://github.com/Mareanx/windows-server-/assets/104228036/bc0b23b1-7485-452b-a04f-0becebad1417)
+
+Para verificar se tudo está funcionando corretamente basta colocar o IP da sua maquina no navegador. Se estiver tudo ok irá aparecer a seguinte tela: 
+
+![Captura de tela de 2024-06-16 08-50-35](https://github.com/Mareanx/windows-server-/assets/104228036/516bb258-f576-4693-b751-03e656beb940)
+
+
+
 
 
 
