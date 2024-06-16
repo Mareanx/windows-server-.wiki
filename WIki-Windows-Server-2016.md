@@ -1079,7 +1079,8 @@ Agora clique com o botão esquerdo do mouse em cima de IPV4 e selecione "Display
 Um servidor de impressão é um dispositivo ou software que gerencia impressoras e processos de impressão em uma rede de computadores. Ele desempenha um papel crucial ao facilitar o compartilhamento de impressoras entre vários usuários, oferecendo uma maneira centralizada de controlar e monitorar tarefas de impressão. Além disso, um servidor de impressão pode fornecer recursos adicionais, como filas de impressão para gerenciar múltiplos trabalhos de impressão, controle de acesso para proteger documentos confidenciais e suporte a diferentes tipos de impressoras e protocolos de rede.
 
 **Funções Principais de um Servidor de Impressão:**
-> **Compartilhamento de Impressoras: **Permite que várias máquinas na rede acessem uma ou mais impressoras compartilhadas, reduzindo a necessidade de comprar e manter várias impressoras individuais.
+
+> **Compartilhamento de Impressoras:** Permite que várias máquinas na rede acessem uma ou mais impressoras compartilhadas, reduzindo a necessidade de comprar e manter várias impressoras individuais.
 
 > **Gerenciamento Centralizado:** Facilita o gerenciamento de todas as impressoras conectadas à rede a partir de um local central, o que inclui monitoramento de status, configuração de parâmetros e atualizações de firmware.
 
