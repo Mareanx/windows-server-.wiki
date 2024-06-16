@@ -618,7 +618,7 @@ Para fazer as configurações necessárias vamos até Tools e em seguida clique 
 
 O Gerenciamento de Quotas permite aos administradores de sistema definir limites de utilização de recursos para pastas específicas, controlando, por exemplo, a quantidade máxima de espaço que uma pasta pode conter. Esta funcionalidade é essencial para manter o controle sobre o uso de armazenamento e evitar que um único usuário ou aplicativo monopolize os recursos do sistema.
 
-#####**Funcionalidades do Gerenciamento de Quotas:**
+##### **Funcionalidades do Gerenciamento de Quotas:**
 
 **Definição de Limites de Armazenamento:**
 > Permite estabelecer limites precisos de espaço em disco para diretórios específicos.
