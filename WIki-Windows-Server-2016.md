@@ -666,7 +666,7 @@ Isso garante que todas as pastas ou diretórios configurados com um determinado 
 
 ![Captura de tela de 2024-06-16 13-31-41](https://github.com/Mareanx/windows-server-/assets/104228036/4e0689aa-f954-436b-a5fb-00bcdd3aea98)
 
-##### Gerenciamento de Restrição de Arquivos e Regras de File Screens
+#### Gerenciamento de Restrição de Arquivos e Regras de File Screens
 
 O "File Screens Management" e "File Screens" são recursos essenciais para administradores de sistemas que precisam impor políticas restritivas sobre os tipos de arquivos que podem ser armazenados em diretórios específicos. Esses recursos permitem configurar e aplicar regras detalhadas para controlar o conteúdo dos arquivos e proteger a integridade e segurança dos dados armazenados.
 
