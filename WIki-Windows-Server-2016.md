@@ -1076,6 +1076,7 @@ Agora clique com o botão esquerdo do mouse em cima de IPV4 e selecione "Display
 ***
 
 ## 12. Servidor de Impressão
+
 Um servidor de impressão é um dispositivo ou software que gerencia impressoras e processos de impressão em uma rede de computadores. Ele desempenha um papel crucial ao facilitar o compartilhamento de impressoras entre vários usuários, oferecendo uma maneira centralizada de controlar e monitorar tarefas de impressão. Além disso, um servidor de impressão pode fornecer recursos adicionais, como filas de impressão para gerenciar múltiplos trabalhos de impressão, controle de acesso para proteger documentos confidenciais e suporte a diferentes tipos de impressoras e protocolos de rede.
 
 **Funções Principais de um Servidor de Impressão:**
@@ -1092,13 +1093,72 @@ Um servidor de impressão é um dispositivo ou software que gerencia impressoras
 
 Um servidor de impressão é essencial em ambientes corporativos e educacionais onde várias pessoas precisam acessar recursos de impressão de forma simultânea e segura. Ele simplifica a gestão de recursos de impressão, promovendo um ambiente de trabalho mais eficiente e produtivo.
 
+### Instalação 
+
+Passos para Instalação do Servidor de Impressão no Windows Server:
+
+* Abra o Gerenciador do Servidor no Windows Server.
+* Clique em Adicionar funções e recursos.
+* Avance até a tela de seleção de funções e marque a caixa de seleção Servidor de Impressão.
+* Continue com a instalação, seguindo as instruções padrão.
+
+Assim como mostrado nos passoas abaixo: 
+
+1° passo: 
+
+![Captura de tela de 2024-06-16 18-34-08](https://github.com/Mareanx/windows-server-/assets/104228036/4229113d-8851-4b08-b328-c6d32809f0d6)
+
+
+
+2° passo: 
+
+![Captura de tela de 2024-06-16 18-34-16](https://github.com/Mareanx/windows-server-/assets/104228036/f9fc0ad4-a596-4aa0-bdea-bde1775076f5)
 
 
 
 
+3° passo:
+
+![Captura de tela de 2024-06-16 18-34-37](https://github.com/Mareanx/windows-server-/assets/104228036/40a98202-9596-42e1-a118-4659e4554739)
 
 
 
+4° passo:
+
+![Captura de tela de 2024-06-16 18-35-21](https://github.com/Mareanx/windows-server-/assets/104228036/0ff78c84-c4fa-491a-95ad-8728a199c887)
+
+
+5° passo:
+
+![Captura de tela de 2024-06-16 18-35-27](https://github.com/Mareanx/windows-server-/assets/104228036/8c1a9ebd-33a4-4368-a932-acdb06be9494)
+
+
+6° passo (selecione o Internet Printing):
+
+![Captura de tela de 2024-06-16 18-35-55](https://github.com/Mareanx/windows-server-/assets/104228036/c1afbd5b-78ff-48b4-8c40-70439393cb95)
+
+
+7° passo: 
+
+![Captura de tela de 2024-06-16 18-36-08](https://github.com/Mareanx/windows-server-/assets/104228036/2c1932d8-2020-4859-8871-b1c82d928dbf)
+
+
+
+8° passo: 
+
+![Captura de tela de 2024-06-16 18-36-40](https://github.com/Mareanx/windows-server-/assets/104228036/54d77ef7-b497-4516-be55-23c3ed081486)
+
+
+
+9° passo: 
+
+![Captura de tela de 2024-06-16 18-36-50](https://github.com/Mareanx/windows-server-/assets/104228036/8a59753d-c328-44e3-be60-379245ea58e5)
+
+
+
+10° passo:
+
+![Captura de tela de 2024-06-16 18-38-51](https://github.com/Mareanx/windows-server-/assets/104228036/e2e7c468-7c9f-499c-b583-3f4ea37e4e09)
 
 
 
