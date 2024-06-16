@@ -1200,6 +1200,59 @@ Em um ambiente de Print Server, que é um servidor dedicado ao gerenciamento de 
 
 Essas pastas e configurações são fundamentais para o funcionamento eficiente e para a administração centralizada das impressoras dentro de um ambiente de rede. Elas permitem que os administradores gerenciem facilmente os drivers, formas de papel, portas e impressoras, garantindo que as operações de impressão sejam suaves e sem problemas para todos os usuários da rede.
 
+Agora iremos adicionar uma porta padrão para as impressoras. Para isso vamos seguir os seguintes passos: 
+
+* No Print Management, localize o nome do servidor de impressão na barra lateral esquerda, abaixo de "Servidores de Impressão".
+
+* Clique com o botão esquerdo no nome do servidor de impressão e selecione Propriedades.
+
+![Captura de tela de 2024-06-16 19-18-16](https://github.com/Mareanx/windows-server-/assets/104228036/da6c7199-a2eb-4c75-ab0d-bb44efc3b100)
+
+* Na janela de propriedades do servidor de impressão, vá para a guia Portas.
+
+* Aqui você verá uma lista de todas as portas de impressora atualmente configuradas no servidor.
+
+![Captura de tela de 2024-06-16 19-18-47](https://github.com/Mareanx/windows-server-/assets/104228036/3b35acd3-d954-4776-8f9d-e047ec98531c)
+
+* Para adicionar uma nova porta padrão, clique em Adicionar Porta... ou Adicionar Porta Padrão... (dependendo da versão do Windows Server).
+
+* Siga o assistente para adicionar a porta. Você pode escolher uma porta física (como uma porta USB ou Ethernet) ou uma porta lógica configurada para gerenciar a comunicação com as impressoras.
+
+![Captura de tela de 2024-06-16 19-20-44](https://github.com/Mareanx/windows-server-/assets/104228036/a7140e5a-bdfb-4582-bf50-484ba0e97625)
+
+* Selecione a opção Standard TCP/IP e depois em New Port
+
+![Captura de tela de 2024-06-16 19-20-48](https://github.com/Mareanx/windows-server-/assets/104228036/08fb30e5-66d7-413a-98e2-5cf1fe9bd2b3)
+
+![Captura de tela de 2024-06-16 19-22-10](https://github.com/Mareanx/windows-server-/assets/104228036/0a3e3dff-fffa-4e8d-9d04-4b567306921c)
+
+Agora vamos colocar o IP da impressora e a porta.
+
+![Captura de tela de 2024-06-16 19-23-30](https://github.com/Mareanx/windows-server-/assets/104228036/24bde99e-50b5-4aba-931a-41d2e199baf2)
+
+![Captura de tela de 2024-06-16 19-23-46](https://github.com/Mareanx/windows-server-/assets/104228036/f31aa4a4-04ac-46d4-8035-7d9e4fe41160)
+
+Depois aperte em "Next": 
+
+![Captura de tela de 2024-06-16 19-23-51](https://github.com/Mareanx/windows-server-/assets/104228036/6cfc9219-83ba-4664-bf75-1e60e3ddae42)
+
+"Next" novamente: 
+
+![Captura de tela de 2024-06-16 19-25-00](https://github.com/Mareanx/windows-server-/assets/104228036/88ee36a7-bbae-4049-a2ac-e0937bfa09de)
+
+Agora finalize em "finish": 
+
+![Captura de tela de 2024-06-16 19-26-01](https://github.com/Mareanx/windows-server-/assets/104228036/66e69b66-ef28-4de6-b8e2-ce444c3bb428)
+
+Pronto, agora é possível ver a porta que acabamos de adicionar: 
+
+
+![Captura de tela de 2024-06-16 19-27-24](https://github.com/Mareanx/windows-server-/assets/104228036/d27cbcea-5871-449b-8d16-8fb311baceec)
+
+
+
+
+
 
 
 
