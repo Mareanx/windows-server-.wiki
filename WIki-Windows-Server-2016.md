@@ -728,6 +728,29 @@ Agora, no Reports Storage Management, configuramos os relatórios que o servidor
 
 [Gravação de tela de 16-06-2024 13:53:10.webm](https://github.com/Mareanx/windows-server-/assets/104228036/ba12c668-fff0-4a2d-b9db-33d94ff73b21)
 
+![Captura de tela de 2024-06-16 13-59-55](https://github.com/Mareanx/windows-server-/assets/104228036/6f9c966d-0a6c-402f-a612-b2191b83d4b4)
+
+### Monitoramento em Tempo Real com File Management Tasks
+![Captura de tela de 2024-06-16 13-59-55](https://github.com/Mareanx/windows-server-/assets/104228036/6f9c966d-0a6c-402f-a612-b2191b83d4b4)
+
+
+No File Management Tasks, você pode monitorar em tempo real todas as atividades que estão ocorrendo no servidor de arquivos. Esta funcionalidade é essencial para administradores de sistema e equipes de TI, pois oferece uma visão detalhada das operações que estão sendo executadas no momento. Aqui estão alguns pontos importantes sobre essa ferramenta:
+
+> Visibilidade em Tempo Real: Você pode ver instantaneamente quaisquer ações ou processos que estão acontecendo no servidor de arquivos. Isso inclui operações de criação, modificação, exclusão de arquivos, além de acessos e transferências de dados.
+
+> Monitoramento de Atividades Críticas: É possível identificar e monitorar atividades críticas, como alterações em arquivos sensíveis, acesso não autorizado ou tentativas de modificação de configurações importantes do sistema.
+
+> Auditoria e Segurança: A capacidade de visualizar as atividades em tempo real também é crucial para fins de auditoria e segurança. Administradores podem rapidamente detectar comportamentos incomuns ou potenciais ameaças à segurança do servidor.
+
+> Resolução de Problemas: Se houver problemas operacionais ou de desempenho, o monitoramento em tempo real permite uma rápida identificação e resolução, minimizando o impacto nos usuários e na continuidade dos serviços.
+
+> Histórico de Atividades: Além de monitorar em tempo real, muitas plataformas oferecem a capacidade de revisar um histórico detalhado de atividades anteriores, o que é valioso para análises retrospectivas e investigações pós-incidentes.
+
+> Em resumo, o File Management Tasks não apenas proporciona visibilidade imediata das operações atuais no servidor de arquivos, mas também desempenha um papel fundamental na manutenção da segurança, conformidade e eficiência operacional do ambiente de TI.
+
+Como não tem ninguém usando está vazio. 
+
+![Captura de tela de 2024-06-16 13-58-47](https://github.com/Mareanx/windows-server-/assets/104228036/93080f12-e81a-4763-8e67-0bfc4c71d712)
 
 
 
