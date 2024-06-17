@@ -19,6 +19,9 @@ Ao navegar por esta Wiki, você mergulhará em informações detalhadas e recurs
 
 > **Link para download da ISO:** https://www.microsoft.com/pt-br/evalcenter/download-windows-server-2016
 
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/32d03496-cebe-4f98-b7d8-d5db845a8fdc)
+
+
 
 ***
 ## 3. Especificação do Computador: 
