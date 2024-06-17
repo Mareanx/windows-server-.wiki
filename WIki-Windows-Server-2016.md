@@ -1650,7 +1650,7 @@ Aqui podemos visualizar as configurações que foram criadas.
 
 ![Captura de tela de 2024-06-16 22-31-13](https://github.com/Mareanx/windows-server-/assets/104228036/d7c4860b-0088-4c1f-bad0-2456b5c3adbf)
 
-## 13. Conclusão
+## 14. Conclusão
 
 A configuração e gestão eficaz dos serviços fundamentais no ambiente de rede são essenciais para garantir operações seguras e eficientes. Desde a implementação do Active Directory para controle de acesso e gerenciamento de políticas até a configuração de serviços como IIS para hospedagem web e DHCP para atribuição dinâmica de endereços IP, cada aspecto desempenha um papel crucial na estruturação da infraestrutura de TI de uma organização.
 
