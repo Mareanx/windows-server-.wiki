@@ -1314,34 +1314,161 @@ Atualize  a página web **127.0.0.1/printers/** e você verá nossa nova impress
 
 ![Captura de tela de 2024-06-16 19-51-32](https://github.com/Mareanx/windows-server-/assets/104228036/c0b9c9c3-9c7a-466a-8d5f-45f1c99593f7)
 
-## 13. Active Directory (AD DC) & Acesso do Cliente
+## 13. Active Directory: Serviço de Diretório Centralizado da Microsoft para Redes Corporativas
+
+O Active Directory (AD) é um serviço de diretório desenvolvido pela Microsoft, fundamental para a gestão de recursos de rede em ambientes corporativos que utilizam sistemas operacionais Windows Server. Abaixo estão os principais aspectos do Active Directory:
+
+> **Serviço de Diretório:** O AD funciona como um repositório centralizado para armazenar informações e configurações de rede, incluindo usuários, computadores, grupos de segurança, políticas de grupo e outros objetos.
+
+> **Organização Hierárquica:** Os recursos são organizados em unidades lógicas chamadas de domínios. Múltiplos domínios podem ser agrupados em uma estrutura hierárquica conhecida como árvore de domínio.
+
+> **Autenticação e Autorização:** O AD gerencia autenticação e autorização de usuários e computadores na rede, garantindo que apenas usuários autorizados tenham acesso aos recursos específicos com base em suas permissões.
+
+> **Políticas de Grupo:** Utiliza Políticas de Grupo para definir configurações de segurança, configurações de desktop e outras configurações para usuários e computadores dentro da rede, garantindo consistência e conformidade.
+
+> **Integração com Serviços Microsoft:** Integra-se de forma nativa com outros serviços da Microsoft, como Exchange Server para e-mail, SharePoint para colaboração e outros, facilitando a administração e o uso integrado desses serviços.
+
+> **Replicação e Tolerância a Falhas:** O AD suporta replicação de dados entre múltiplos controladores de domínio para assegurar disponibilidade contínua e resistência a falhas na rede.
+
+> **Segurança Avançada:** Oferece recursos robustos de segurança, incluindo controle granular de acesso, criptografia de dados, políticas de senha e auditoria, garantindo a proteção dos dados e recursos da organização.
+
+> **Escalabilidade e Desempenho:** Projetado para suportar redes de grande porte, o AD é altamente escalável e otimizado para oferecer desempenho eficiente mesmo em ambientes com muitos usuários e recursos.
+
+O Active Directory desempenha um papel crucial na administração de redes corporativas baseadas em tecnologias Microsoft, proporcionando uma infraestrutura centralizada e segura para gerenciamento de identidade, acesso e recursos de rede.
+
+### Instalando
+
+1° passo: 
+
+![Captura de tela de 2024-06-16 20-45-49](https://github.com/Mareanx/windows-server-/assets/104228036/311b8ee5-5b91-482f-a1fb-4d8aa2b6c244)
+
+2° passo: 
+
+![Captura de tela de 2024-06-16 20-45-58](https://github.com/Mareanx/windows-server-/assets/104228036/0c867b25-c73f-4856-9247-c47c6451f549)
+
+3° passo: 
+
+![Captura de tela de 2024-06-16 20-47-32](https://github.com/Mareanx/windows-server-/assets/104228036/28630de8-7d93-4ee4-b544-0b0ad40269c7)
+
+4° passo: 
+
+![Captura de tela de 2024-06-16 20-47-43](https://github.com/Mareanx/windows-server-/assets/104228036/817d0911-c314-4b30-bc18-179f8835c499)
+
+5° passo: 
+
+![Uploading Captura de tela de 2024-06-16 20-47-50.png…]()
+
+6° passo: 
+
+![Captura de tela de 2024-06-16 20-48-20](https://github.com/Mareanx/windows-server-/assets/104228036/eb72e4f7-32b6-4ecf-8dba-6268d92f08f8)
+
+7° passo (clique em Promote this server to a domain controller) : 
+
+![Captura de tela de 2024-06-16 20-48-20](https://github.com/Mareanx/windows-server-/assets/104228036/40d16574-adb4-4a22-b71d-fe849515da06)
+
+8° passo: 
+
+**como domínio eu coloquei IFMA.MARIANA**
+
+![Captura de tela de 2024-06-16 20-48-25](https://github.com/Mareanx/windows-server-/assets/104228036/7a0febf2-aa52-408d-8985-e5161fcae258)
 
 
+![Captura de tela de 2024-06-16 20-48-58](https://github.com/Mareanx/windows-server-/assets/104228036/c6677f55-e5e5-41f0-8f49-a2f2033b6ece)
 
 
+9° passo (clique em "Next"), na próxima tela devemos colocar nossa senha:
 
 
+![Captura de tela de 2024-06-16 20-49-45](https://github.com/Mareanx/windows-server-/assets/104228036/27fb8629-34c5-49df-8a24-55c3c251a607)
 
 
+![Captura de tela de 2024-06-16 20-50-12](https://github.com/Mareanx/windows-server-/assets/104228036/79126941-c016-4209-89bb-4cb4132d4f2f)
+
+Prossiga: 
+
+![Captura de tela de 2024-06-16 20-58-51](https://github.com/Mareanx/windows-server-/assets/104228036/5aacbf4c-7358-4e8f-83f6-0541e55d835a)
+
+Agora clique em next até chegar em NetBios: 
 
 
+![Captura de tela de 2024-06-16 20-58-51](https://github.com/Mareanx/windows-server-/assets/104228036/108efbe2-05b1-4b87-82da-a8862b749ee2)
 
 
+Coloque o nome desejado no NetBIOS: 
+
+![Captura de tela de 2024-06-16 20-59-13](https://github.com/Mareanx/windows-server-/assets/104228036/3cdc2dbb-a9ea-4991-80ef-781246c1f2ee)
+
+Aperte em "Next"
+
+![Captura de tela de 2024-06-16 21-02-26](https://github.com/Mareanx/windows-server-/assets/104228036/1b3956ff-22ec-4110-b245-6be9dc822407)
+
+Aperte "Next", em Review Options irá mostrar um resumo das configurações feitas
+
+![Captura de tela de 2024-06-16 21-03-10](https://github.com/Mareanx/windows-server-/assets/104228036/ed13fcdf-5a24-4b00-91cc-277e7a10cc4e)
+
+Aperte em "Next" novamente, em Prerequisites Check irá mostrar as atualizações que precisam ser feitas, os avisos com o simbolo de atenção são normais, caso você encontre algum aviso em vermelho é porque existe algum problema para ser resolvido em seu servidor
 
 
+![Captura de tela de 2024-06-16 21-07-55](https://github.com/Mareanx/windows-server-/assets/104228036/2d5c16c8-34c6-42e8-91fb-043def046f96)
 
 
+Clique em "Install" para concluir e espere sua máquina reiniciar: 
+
+![Captura de tela de 2024-06-16 21-09-11](https://github.com/Mareanx/windows-server-/assets/104228036/dccaa00a-0d56-48b7-83df-28392ad886e9)
 
 
+![Captura de tela de 2024-06-16 21-10-39](https://github.com/Mareanx/windows-server-/assets/104228036/18cbef80-f5e9-4563-8e8e-6855cbf88963)
 
 
+![Captura de tela de 2024-06-16 21-10-48](https://github.com/Mareanx/windows-server-/assets/104228036/2c5336fe-a050-467f-bc47-0085ec42a994)
 
 
+![Captura de tela de 2024-06-16 21-11-06](https://github.com/Mareanx/windows-server-/assets/104228036/77732d86-e865-41a7-a49a-08787ce9f36b)
 
 
+![Captura de tela de 2024-06-16 21-17-45](https://github.com/Mareanx/windows-server-/assets/104228036/473189da-d666-47f1-bac6-67278011c16c)
+
+Agora é possível notar que a tela inicial mudou 
+
+![Captura de tela de 2024-06-16 21-18-11](https://github.com/Mareanx/windows-server-/assets/104228036/e02cbf1b-bf3b-4062-92f0-46b9b8f83545)
+
+### Configurando do Active Directory 
+
+Primeiramente vamos em "Tools" e em seguida em "DNS":
+
+![Captura de tela de 2024-06-16 21-24-36](https://github.com/Mareanx/windows-server-/assets/104228036/02e60f3d-0743-40a2-99d4-524e00ccc9df)
+
+Ao clicar em DNS você irá para uma tela que mostrará todas as configurações pré-definidas: 
+
+![Captura de tela de 2024-06-16 21-25-13](https://github.com/Mareanx/windows-server-/assets/104228036/74e7a459-883c-447e-b26d-5b6f2fbb208f)
+
+Para criar uma nova configuração de DNS no Active Directory, você pode seguir estes passos simples:
+
+**Acesso ao Gerenciador de DNS:**
+> Abra o "Gerenciador de DNS" no servidor Windows onde o Active Directory está configurado.
+
+**Localização do Domínio:**
+> Navegue até o domínio desejado no painel esquerdo do Gerenciador de DNS.
+
+**Criação de Novo Registro:**
+> Clique com o botão direito do mouse no nome do domínio específico.
+
+**Selecione uma das opções disponíveis no menu contextual, como:**
+
+> New Host (A or AAAA): Para criar um novo registro de host IPv4 ou IPv6:
+
+![Captura de tela de 2024-06-16 21-32-04](https://github.com/Mareanx/windows-server-/assets/104228036/a231f672-3679-44a0-a798-511765547e95)
+
+![Captura de tela de 2024-06-16 21-30-23](https://github.com/Mareanx/windows-server-/assets/104228036/b8144b0e-2720-4398-aea6-01fae556d3c2)
 
 
+> New Alias (CNAME): Para configurar um novo registro de alias, que permite múltiplos nomes para o mesmo host.
+Essas opções permitem que você configure novos registros de DNS conforme necessário para gerenciar e acessar recursos dentro da rede corporativa. Certifique-se de fornecer os detalhes corretos para cada novo registro criado no seu domínio do Active Directory.:
 
+![Captura de tela de 2024-06-16 21-34-18](https://github.com/Mareanx/windows-server-/assets/104228036/52aaed01-9a08-4191-bd8f-d54396dce395)
+
+
+![Captura de tela de 2024-06-16 21-30-37](https://github.com/Mareanx/windows-server-/assets/104228036/77239662-efce-4d1c-bb8f-ea26e6a9acea)
 
 
 
