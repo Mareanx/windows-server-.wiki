@@ -1470,6 +1470,204 @@ Essas opções permitem que você configure novos registros de DNS conforme nece
 
 ![Captura de tela de 2024-06-16 21-30-37](https://github.com/Mareanx/windows-server-/assets/104228036/77239662-efce-4d1c-bb8f-ea26e6a9acea)
 
+Agora vamos em "tools" novamente e em seguida vamos até Active Directory Users and Computers
+
+
+![Captura de tela de 2024-06-16 21-38-46](https://github.com/Mareanx/windows-server-/assets/104228036/b14d23d2-82a4-4ac2-aea7-ac1cae075fae)
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/b4a7786a-7e74-47be-9a81-a7d229fbb131)
+
+Nessa janela do Active Directory, é onde configuramos todas as políticas de grupo do Windows. Na pasta "Users", encontramos vários usuários listados, porém não é aconselhável criar novos usuários diretamente nessa pasta para evitar desorganização.
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/c9eae1b6-62e9-4844-8300-779896c009c4)
+
+Para resolver isso, vamos clicar com o botão direito do mouse em cima de "IFMA.MARIANA" e em seguida selecionar "New" e depois "Organizational Unit" para criar uma unidade organizacional. Isso nos permite estruturar a organização de forma mais eficiente, como separar diferentes setores ou departamentos da empresa.
+
+![Captura de tela de 2024-06-16 21-41-33](https://github.com/Mareanx/windows-server-/assets/104228036/86ef42e2-3533-4f4d-b67a-9143bc564594)
+
+
+![Captura de tela de 2024-06-16 21-41-53](https://github.com/Mareanx/windows-server-/assets/104228036/f41973b1-cb71-4d93-bd83-921209611b4a)
+
+Após clicar com o botão direito do mouse em "IFMA.MARIANA" e selecionar "New" e depois "Organizational Unit", criei uma unidade organizacional chamada "Alunos" para separar todos os alunos, como em uma escola. Também criei uma unidade para os professores, facilitando a organização e o gerenciamento dos diferentes grupos dentro da estrutura do Active Directory.
+
+
+![Captura de tela de 2024-06-16 21-42-44](https://github.com/Mareanx/windows-server-/assets/104228036/ba771b3f-14a5-42a4-a1b9-002f4a3951e7)
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/4abea831-4b6e-4080-a0b5-056906e08db9)
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/b844d17c-9b84-4d4a-9d29-215d590d305e)
+
+Agora, ao clicar com o botão direito do mouse na unidade dos professores e selecionar "New" e depois "User", vamos proceder com a criação de um novo usuário no Active Directory.
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/b1f0781f-ba4a-452e-94ba-c4380af3ce07)
+
+Nessa tela, o processo é direto: você insere o nome e sobrenome do usuário, seguido pelo nome de login único. Se houver duplicidade de nomes, estratégias como inverter o nome e sobrenome ou usar um segundo sobrenome são recomendadas para contornar essa questão.
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/4a7fae72-1aea-4e43-956b-f4524bb8a102)
+
+Nesta tela, você define a senha inicial para o usuário. Essa senha inicial deve ser padrão para todos os novos usuários, pois vamos marcar a opção "User must change password at next logon", que obriga o usuário a trocar a senha no próximo login. Isso é crucial para garantir a segurança da empresa. Além disso, cada usuário é responsável por sua própria conta, pois todas as ações serão registradas em seu 
+
+
+![Captura de tela de 2024-06-16 21-48-38](https://github.com/Mareanx/windows-server-/assets/104228036/90d7d861-798b-4585-b295-144b5f3f3e79)
+
+Agora é só finalizar no finish
+
+![Captura de tela de 2024-06-16 21-50-03](https://github.com/Mareanx/windows-server-/assets/104228036/3044dd31-0855-4100-b4fa-9d7fde2954e1)
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/2218c2f0-0e1c-49d9-a363-acb952060584)
+
+Após criar o usuário, você pode clicar com o botão direito sobre ele e selecionar "Properties".
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/a8c9a267-ba9b-41a2-9121-0ee4d6786e1b)
+
+Ao acessar as propriedades do usuário no Active Directory, você encontrará diversas guias que detalham informações essenciais:
+
+* **Account:** Inclui detalhes como nome de usuário, senha, status da conta (ativa ou desativada) e opções de bloqueio de conta.
+
+* **General:** Oferece informações gerais como nome completo, descrição, e foto do usuário.
+
+* **Address:** Contém detalhes de endereço, como rua, cidade, estado, CEP, país e outras informações de contato.
+
+* **Telephones:** Inclui números de telefone como residencial, comercial, celular e fax.
+
+* **Organization:** Fornece informações sobre a organização do usuário, como nome da empresa, departamento, cargo e gerente.
+
+* **Account:** Configurações adicionais da conta, como a exigência de alteração de senha no próximo logon, senha que nunca expira, e permissões para alterar a própria senha.
+
+* **Profile:** Inclui configurações de perfil do usuário, como pasta inicial, caminho do script de logon, unidade de mapeamento, e configurações de diretiva de grupo.
+
+* **Member Of:** Mostra os grupos dos quais o usuário é membro, facilitando a gestão de permissões e acessos.
+
+Essas guias fornecem um conjunto abrangente de informações e configurações para administrar de forma eficiente as contas de usuário no ambiente do Active Directory.
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/bcbd7c68-cc19-4172-a5d7-31219fe52e1c)
+
+Em "Member Of", é onde configuramos as permissões do usuário no Active Directory. Por exemplo, se criamos um novo usuário para ser o administrador do servidor, podemos atribuir permissões adicionando-o aos grupos apropriados.
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/7337efa0-1119-42f0-84f6-65e2bf4a76f9)
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/01ed931c-b180-4075-869f-014ce76d0c8c)
+
+Depois, clique em "Find Now" para listar todos os tipos de usuários disponíveis. Em seguida, você pode selecionar quais permissões deseja atribuir a esse usuário, adicionando-o aos grupos relevantes no Active Directory.
+
+![Captura de tela de 2024-06-16 21-56-59](https://github.com/Mareanx/windows-server-/assets/104228036/841973f5-85f0-4a1a-9814-fc202808ea71)
+
+No meu caso, escolhi estas permissões porque este usuário será o administrador.
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/39d6ba08-c0cc-4081-944d-aa97003f875c)
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/cf7dd343-34f9-4d88-b40f-28b68a9e6583)
+
+![Captura de tela de 2024-06-16 22-00-26](https://github.com/Mareanx/windows-server-/assets/104228036/55925caa-a296-45ee-b6f6-04304dfedf22)
+
+
+Agora, vá em "Tools" e depois em "Group Policy Management" para configurar as políticas de grupo no Active Directory.
+
+![Captura de tela de 2024-06-16 22-03-50](https://github.com/Mareanx/windows-server-/assets/104228036/6fa5a415-cec3-47d6-9fc5-47f4e0ecb4ee)
+
+![Captura de tela de 2024-06-16 22-03-58](https://github.com/Mareanx/windows-server-/assets/104228036/4d404ea9-361a-40eb-95aa-1676f6b9c0d5)
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/ab0b8f91-6bfb-4b99-8fdf-4241fd65b672)
+
+Em "Domains" > "IFMA.MARIANA" > "Default Domain Policy", clique com o botão direito do mouse e selecione "Edit" para editar as configurações padrão do seu domínio no Editor de Políticas de Grupo (Group Policy Management Editor).
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/1854fd9a-2406-48a1-a5db-08cfac0e5cab)
+
+Aqui no Editor de Políticas de Grupo (Group Policy Management Editor), temos duas categorias principais: "Computer Configuration" e "User Configuration". As configurações em "Computer Configuration" são aplicadas às máquinas em si, independentemente do usuário que fizer login. Já as configurações em "User Configuration" são aplicadas ao usuário, permitindo personalizações individuais, mesmo que diferentes usuários usem o mesmo computador.
+
+Existem diversas configurações disponíveis, desde restringir o acesso a programas específicos até criar configurações altamente personalizadas para usuários ou grupos de usuários. Vou destacar algumas configurações que você pode configurar aqui:
+
+> Restrições de Programas: Permitir ou bloquear o uso de determinados programas.
+
+> Configurações de Segurança: Definir políticas de senha, restrições de conta, e configurações de segurança do sistema.
+
+> Configurações de Rede: Definir configurações de proxy, mapeamento de unidades de rede, e políticas de firewall.
+
+> Configurações de Desktop: Definir papéis de parede, ícones e outras configurações visuais.
+
+> Scripts de Logon e Logoff: Executar scripts específicos durante o logon ou logoff do usuário.
+
+> Redirecionamento de Pastas: Redirecionar pastas do perfil do usuário para localizações específicas na rede.
+
+Essas são apenas algumas das configurações que você pode personalizar aqui no Editor de Políticas de Grupo para gerenciar e controlar o ambiente de rede de forma eficiente e segura.
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/6a7a250a-459e-4454-8ba7-41e8ac22cdca)
+
+Em "Computer Configuration" > "Windows Settings" > "Security Settings" > "Account Policies" > "Password Policy", encontramos várias configurações para controlar políticas de senha:
+
+> Enforce password history: Determina o número de senhas anteriores que devem ser lembradas e impede que os usuários escolham uma senha que já foi usada recentemente.
+
+> Maximum password age: Define a duração máxima de uma senha antes que o sistema exija que o usuário a altere.
+
+> Minimum password age: Define a duração mínima que uma senha deve ser mantida antes que o usuário possa alterá-la novamente.
+
+> Minimum password length: Especifica o número mínimo de caracteres necessários para uma senha.
+
+> Password must meet complexity requirements: Exige que as senhas atendam a requisitos de complexidade, como a inclusão de letras maiúsculas, minúsculas, números e caracteres especiais.
+
+> Store passwords using reversible encryption: Determina se as senhas são armazenadas usando criptografia reversível. É altamente recomendável deixar esta configuração desabilitada por questões de segurança, pois a criptografia reversível pode expor as senhas.
+
+Essas configurações são essenciais para garantir a segurança das senhas dentro da rede, promovendo práticas de segurança robustas e alinhadas com as melhores práticas de gestão de identidade e acesso.
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/39cb024b-d4db-4b8d-858d-f62deceb6177)
+
+Em "Password must meet complexity requirements", vamos desabilitar essa configuração. Isso significa que os usuários não precisarão mais criar senhas que atendam a requisitos de complexidade, como incluir letras maiúsculas, minúsculas, números e caracteres especiais. Com essa alteração, os usuários poderão escolher senhas que contenham apenas letras ou apenas números, simplificando o processo de criação de senha sem restrições adicionais de complexidade.
+
+
+![Captura de tela de 2024-06-16 22-19-41](https://github.com/Mareanx/windows-server-/assets/104228036/b5f06876-14a6-44ca-8616-5bbc31fc7e6b)
+
+
+![Captura de tela de 2024-06-16 22-20-08](https://github.com/Mareanx/windows-server-/assets/104228036/4f12e349-c451-4e01-a027-e85fb371509f)
+
+Agora, em "Minimum password length" (Comprimento mínimo da senha), você pode configurar o número mínimo de caracteres que uma senha deve ter. Isso define a quantidade mínima de caracteres que os usuários devem incluir em suas senhas para garantir uma segurança básica.
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/b2b5fd06-7de2-459d-aef9-c3cb341cc89f)
+
+Vou definir o tamanho mínimo da senha como 5 caracteres. É importante notar que esse valor não é recomendado para ambientes reais devido a questões de segurança, mas serve como exemplo para ilustrar como configurar essa política no Active Directory.
+
+![Captura de tela de 2024-06-16 22-21-38](https://github.com/Mareanx/windows-server-/assets/104228036/53209a11-1799-4301-9931-8496ab0e7a78)
+
+Após essa configuração básica, vamos criar uma política específica para o grupo de usuários Alunos. Para isso, clique com o botão direito do mouse sobre a pasta Alunos e selecione "Create a GPO in this domain, and Link it here". Essa ação criará uma nova Diretiva de Grupo (Group Policy Object - GPO) no domínio atual e a vinculará diretamente ao grupo de usuários Alunos.
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/587c1b90-da7d-4e3c-b0ef-dde9711d823c)
+
+Vamos definir o nome da nossa configuração
+
+![Captura de tela de 2024-06-16 22-25-46](https://github.com/Mareanx/windows-server-/assets/104228036/bf3896b4-6cb3-4d91-9831-ca6ccb17365f)
+
+Pronto, agora clique com o botão direito do mouse sobre a configuração recém-criada para que possamos editá-la. Selecione "Edit" para abrir o Editor de Políticas de Grupo (Group Policy Management Editor).
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/9a894247-3b11-4d52-accc-d15751cafe82)
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/c5570199-38cd-4890-b976-f749b3799af0)
+
+Indo em "Computer Configuration" > "Policies" > "Windows Settings" > "Security Settings" > "Local Policies" > "Security Options", encontramos diversas configurações, incluindo "Interactive Logon: Message text for users attempting to log on" (Logon interativo: Texto da mensagem para usuários que tentam fazer logon). Esta configuração permite que você defina uma mensagem personalizada que será exibida aos usuários quando eles tentarem fazer login no sistema.
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/4e389a84-c0ed-4350-92ba-124f48d3dcc2)
+
+![image](https://github.com/Mareanx/windows-server-/assets/104228036/5a5eb526-bed7-49d5-adef-5674e1eae314)
+
+Aqui podemos visualizar as configurações que foram criadas.
+
+![Captura de tela de 2024-06-16 22-31-13](https://github.com/Mareanx/windows-server-/assets/104228036/d7c4860b-0088-4c1f-bad0-2456b5c3adbf)
+
+## 13. Conclusão
+
+A configuração e gestão eficaz dos serviços fundamentais no ambiente de rede são essenciais para garantir operações seguras e eficientes. Desde a implementação do Active Directory para controle de acesso e gerenciamento de políticas até a configuração de serviços como IIS para hospedagem web e DHCP para atribuição dinâmica de endereços IP, cada aspecto desempenha um papel crucial na estruturação da infraestrutura de TI de uma organização.
+
+Ao compreender e aplicar corretamente esses serviços, as empresas podem otimizar o acesso a recursos, fortalecer a segurança da informação e facilitar a colaboração entre os usuários. A wiki oferece um guia abrangente para administradores de rede, proporcionando insights sobre configurações específicas, melhores práticas de implementação e a importância de cada serviço para o funcionamento harmonioso da rede corporativa.
+
+Com isso, espera-se que os administradores de TI possam utilizar essas informações para maximizar a eficiência operacional, melhorar a segurança cibernética e oferecer um ambiente de trabalho digital confiável e produtivo para todos os usuários da organização.
+
+
+
+
+
+
+
+
+
+
+
 
 
 
